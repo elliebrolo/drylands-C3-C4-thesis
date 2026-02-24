@@ -1,0 +1,27 @@
+# Environment
+venv/
+geo_drylands_env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Conda
+*.conda
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/
+data/era5/
+*.nc
+*.tif
+*.csv
+
+# Output
+output/
+plots/
+
+# OS
+.DS_Store

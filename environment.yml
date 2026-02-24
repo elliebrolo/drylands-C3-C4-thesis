@@ -1,0 +1,42 @@
+name: geo_drylands
+channels:
+  - conda-forge
+dependencies:
+  # Python
+  - python=3.11
+
+  # Core scientific stack
+  - numpy
+  - pandas
+  - scipy
+  - xarray
+  - netcdf4
+  - h5netcdf
+  - cftime
+
+  # Geospatial
+  - geopandas
+  - rasterio
+  - pyproj
+  - shapely
+  - pyogrio
+  - affine
+
+  # Plotting & visualization
+  - matplotlib
+  - seaborn
+  - plotly
+  - folium
+
+  # Machine learning & stats
+  - scikit-learn
+  - statsmodels
+
+  # Utilities
+  - pyyaml
+  - requests
+  - pip
+
+  # Pip-only installs
+  - pip:
+      - "git+https://github.com/fluxnet/shuttle.git"
