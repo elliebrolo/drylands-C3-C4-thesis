@@ -1,0 +1,25 @@
+#
+# Transition date estimate for sevmveblue14ambinc
+#
+# Site: sevmveblue14ambinc
+# Veg Type: GR
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2022
+# Year max: 2022
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:08:58
+# Spline RMSE gcc_mean: 9e-04
+# Spline RMSE gcc_50: 0.00103
+# Spline RMSE gcc_75: 0.00104
+# Spline RMSE gcc_90: 0.00112
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+sevmveblue14ambinc,GR,1000,rising,gcc_90,2022-07-23,2022-07-25,2022-07-29,2022-06-29,2022-07-24,2022-07-28,2022-07-24,2022-07-26,2022-07-30,0.35774,0.35984,0.36867,0.35604,0.37776
+sevmveblue14ambinc,GR,1000,rising,gcc_75,2022-07-25,2022-07-27,2022-07-30,2022-07-24,2022-07-26,2022-07-29,2022-07-26,2022-07-28,2022-08-06,0.35768,0.36205,0.36692,0.35775,0.37501
+sevmveblue14ambinc,GR,1000,rising,gcc_50,2022-07-25,2022-07-26,2022-07-30,2022-07-24,2022-07-25,2022-07-29,2022-07-26,2022-07-27,2022-08-06,0.35629,0.35842,0.36364,0.35453,0.37249
+sevmveblue14ambinc,GR,1000,rising,gcc_mean,2022-07-25,2022-07-27,2022-07-31,2022-07-24,2022-07-26,2022-07-30,2022-07-26,2022-07-28,2022-08-06,0.35633,0.35992,0.36461,0.35627,0.3726
+sevmveblue14ambinc,GR,1000,falling,gcc_90,2022-11-03,2022-10-31,2022-10-16,2022-11-05,2022-11-01,2022-10-19,2022-11-01,2022-10-29,2022-10-13,0.3529,0.35647,0.364,0.3503,0.37758
+sevmveblue14ambinc,GR,1000,falling,gcc_75,2022-11-03,2022-10-31,2022-10-18,2022-11-05,2022-11-01,2022-10-21,2022-11-01,2022-10-30,2022-10-15,0.35215,0.3558,0.3627,0.34966,0.37504
+sevmveblue14ambinc,GR,1000,falling,gcc_50,2022-11-03,2022-11-01,2022-10-20,2022-11-05,2022-11-02,2022-10-23,2022-11-01,2022-10-30,2022-10-18,0.35091,0.35318,0.36079,0.34857,0.37285
+sevmveblue14ambinc,GR,1000,falling,gcc_mean,2022-11-03,2022-10-31,2022-10-19,2022-11-04,2022-11-01,2022-10-22,2022-11-01,2022-10-30,2022-10-18,0.35121,0.35491,0.36134,0.349,0.3727

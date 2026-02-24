@@ -1,0 +1,518 @@
+[
+  {
+    "name": "Acacia constricta"
+  },
+  {
+    "name": "Acacia rovumae"
+  },
+  {
+    "name": "Acer Saccharum Marsh."
+  },
+  {
+    "name": "Achillea millefolium"
+  },
+  {
+    "name": "Agropyron cristatum"
+  },
+  {
+    "name": "Agropyron dasystachyum"
+  },
+  {
+    "name": "Agropyron smithii"
+  },
+  {
+    "name": "Alhagi  ssp."
+  },
+  {
+    "name": "Allenrolfia occidentalis"
+  },
+  {
+    "name": "Alluaudia procera"
+  },
+  {
+    "name": "Alnus incana"
+  },
+  {
+    "name": "Andropogon gerardi"
+  },
+  {
+    "name": "Andropogon gerardii",
+    "extra_info": "Big bluestem"
+  },
+  {
+    "name": "Aristida adscensionis"
+  },
+  {
+    "name": "Aristida purpurea"
+  },
+  {
+    "name": "Aristida spp."
+  },
+  {
+    "name": "Artemesia frigida"
+  },
+  {
+    "name": "Artemesia tridentata var Wyomingensis"
+  },
+  {
+    "name": "Artemisia absinthium"
+  },
+  {
+    "name": "Artemisia arbuscula"
+  },
+  {
+    "name": "Artemisia tridentata"
+  },
+  {
+    "name": "Artemisia tridentata ssp. tridentata"
+  },
+  {
+    "name": "Artemisia tridentata ssp. vaseyana"
+  },
+  {
+    "name": "Artemisia tridentata ssp. wyomingensis"
+  },
+  {
+    "name": "Berlandiera lyrata"
+  },
+  {
+    "name": "Bothriochloa ischaemum"
+  },
+  {
+    "name": "Bothriochloa saccharoides"
+  },
+  {
+    "name": "Bouteloua curtipendula"
+  },
+  {
+    "name": "Bouteloua eriopoda"
+  },
+  {
+    "name": "Bouteloua gracilis"
+  },
+  {
+    "name": "Bouteloua rigidiseta"
+  },
+  {
+    "name": "Bouteloua sp."
+  },
+  {
+    "name": "Brachypodium distachyon"
+  },
+  {
+    "name": "Brassica napus"
+  },
+  {
+    "name": "Bromus inermis"
+  },
+  {
+    "name": "Bromus inermus"
+  },
+  {
+    "name": "Bromus rubens"
+  },
+  {
+    "name": "Bromus tectorum"
+  },
+  {
+    "name": "Calylophus hartwegii"
+  },
+  {
+    "name": "Carex filifolia"
+  },
+  {
+    "name": "Carex. sp."
+  },
+  {
+    "name": "Carya ovata"
+  },
+  {
+    "name": "Carya ovata",
+    "extra_info": "Mill."
+  },
+  {
+    "name": "Celtis occidentalis"
+  },
+  {
+    "name": "Centaurea macula"
+  },
+  {
+    "name": "Ceratocephala testiculata"
+  },
+  {
+    "name": "Cicer arietinum"
+  },
+  {
+    "name": "Cirsium arvense"
+  },
+  {
+    "name": "Commiphora spp."
+  },
+  {
+    "name": "Coreopsis tripteris",
+    "extra_info": "Tall tickseed"
+  },
+  {
+    "name": "Crataegus chrysocarpa"
+  },
+  {
+    "name": "Croton monanthygynus"
+  },
+  {
+    "name": "Cynodon dactylon"
+  },
+  {
+    "name": "Desmodium sessilifolium"
+  },
+  {
+    "name": "Dichelostemma volubile"
+  },
+  {
+    "name": "Distichlis spicata"
+  },
+  {
+    "name": "Elaeagnus commutata"
+  },
+  {
+    "name": "Elymus canadensis",
+    "extra_info": "Canada wild rye"
+  },
+  {
+    "name": "Ephedra viridis"
+  },
+  {
+    "name": "Eragrostis lehmanniana"
+  },
+  {
+    "name": "Eragrostis spp."
+  },
+  {
+    "name": "Ericameria nauseousa"
+  },
+  {
+    "name": "Erodium botrys"
+  },
+  {
+    "name": "Eucalyptus urophylla",
+    "extra_info": "commercial clone"
+  },
+  {
+    "name": "Euphorbia spp."
+  },
+  {
+    "name": "Festuca idahoensis"
+  },
+  {
+    "name": "Flourensia cernua"
+  },
+  {
+    "name": "Gaillardia pulchella"
+  },
+  {
+    "name": "Geum triflorum"
+  },
+  {
+    "name": "Glycine max",
+    "extra_info": "Soybean, glycine mas"
+  },
+  {
+    "name": "Gutierrezia texana"
+  },
+  {
+    "name": "Helianthus annuus",
+    "extra_info": "2015"
+  },
+  {
+    "name": "Helianthus grosseserratus",
+    "extra_info": "Sawtooth sunflower"
+  },
+  {
+    "name": "Heliopsis helianthoides",
+    "extra_info": "Early sunflower"
+  },
+  {
+    "name": "Hesperostipa comata"
+  },
+  {
+    "name": "Hypochaeris glabra"
+  },
+  {
+    "name": "Isocoma drummondii"
+  },
+  {
+    "name": "Juniperus ashei"
+  },
+  {
+    "name": "Juniperus monosperma"
+  },
+  {
+    "name": "Juniperus osteosperma"
+  },
+  {
+    "name": "Juniperus virginiana L."
+  },
+  {
+    "name": "Kochia scoparia"
+  },
+  {
+    "name": "Koeleria cristata"
+  },
+  {
+    "name": "Krascheninnikovia lanata"
+  },
+  {
+    "name": "Larrea tridentada"
+  },
+  {
+    "name": "Linaria vulgaris"
+  },
+  {
+    "name": "Lolium multiflorum"
+  },
+  {
+    "name": "Lolium perenne"
+  },
+  {
+    "name": "Lupinus sp."
+  },
+  {
+    "name": "Medicago sativa"
+  },
+  {
+    "name": "Melilotus officinalis"
+  },
+  {
+    "name": "Miscanthus x giganteus"
+  },
+  {
+    "name": "conifer",
+    "extra_info": "mixed conifer"
+  },
+  {
+    "name": "Muhlenbergia porteri"
+  },
+  {
+    "name": "Muhlenbergia richardsonis"
+  },
+  {
+    "name": "Nassella leuchotricha"
+  },
+  {
+    "name": "Native tallgrass prairie"
+  },
+  {
+    "name": "Opuntia sp."
+  },
+  {
+    "name": "Oryza sativa"
+  },
+  {
+    "name": "Panicum virgatum",
+    "extra_info": "through 2016"
+  },
+  {
+    "name": "Parthenium incanum"
+  },
+  {
+    "name": "Pennisetum ciliare"
+  },
+  {
+    "name": "Penstemon sp."
+  },
+  {
+    "name": "Phalaris arundinaceae"
+  },
+  {
+    "name": "Pinus Edulis"
+  },
+  {
+    "name": "Pinus monophylla"
+  },
+  {
+    "name": "Pinus ponderosa"
+  },
+  {
+    "name": "Pisum sativum"
+  },
+  {
+    "name": "Plantago lanceolata"
+  },
+  {
+    "name": "Pleuraphis mutica"
+  },
+  {
+    "name": "Poa pratensis"
+  },
+  {
+    "name": "Poa secunda"
+  },
+  {
+    "name": "Populus fremonti"
+  },
+  {
+    "name": "Populus fremontii"
+  },
+  {
+    "name": "Populus tremuloides"
+  },
+  {
+    "name": "Prosopis glandulosa"
+  },
+  {
+    "name": "Prosopis pallida"
+  },
+  {
+    "name": "Prosopis velutina"
+  },
+  {
+    "name": "Pseudoroegneria spicata"
+  },
+  {
+    "name": "Purshia stansburiana"
+  },
+  {
+    "name": "Quercus douglasii"
+  },
+  {
+    "name": "Quercus marilandica"
+  },
+  {
+    "name": "Quercus velutina Lam."
+  },
+  {
+    "name": "Quercus virginiana"
+  },
+  {
+    "name": "Ratibida pinnata",
+    "extra_info": "Yellow coneflower"
+  },
+  {
+    "name": "Rudbeckia subtomentosa",
+    "extra_info": "Sweet blackeyed Susan"
+  },
+  {
+    "name": "Salix sp."
+  },
+  {
+    "name": "Salvadora augustifolia"
+  },
+  {
+    "name": "Schizachyrium scoparium",
+    "extra_info": "Little bluestem"
+  },
+  {
+    "name": "Schoenoplectus acutus"
+  },
+  {
+    "name": "Scleropogon brevifolius"
+  },
+  {
+    "name": "Senecio sp."
+  },
+  {
+    "name": "Solidago rigida",
+    "extra_info": "Stiff goldenrod"
+  },
+  {
+    "name": "Sorghastrum nutans"
+  },
+  {
+    "name": "Sorghum bicolor"
+  },
+  {
+    "name": "Sporobolis spp"
+  },
+  {
+    "name": "Sporobolus flexosus"
+  },
+  {
+    "name": "Sporobolus R."
+  },
+  {
+    "name": "Sporobolus spp."
+  },
+  {
+    "name": "Stipa comata"
+  },
+  {
+    "name": "Stipa viridula"
+  },
+  {
+    "name": "Symphoricarpos occidentalis"
+  },
+  {
+    "name": "Symphoricarpos orbiculatus"
+  },
+  {
+    "name": "Symphoricarpos oreophilus var. utahensis"
+  },
+  {
+    "name": "Tamarindus indica"
+  },
+  {
+    "name": "Tamarix sp."
+  },
+  {
+    "name": "Tamarix spp."
+  },
+  {
+    "name": "Thelesperma filifolium"
+  },
+  {
+    "name": "Thymophylla pentachaeta"
+  },
+  {
+    "name": "Trifolium ambiguum"
+  },
+  {
+    "name": "Trifolium ambiguum L."
+  },
+  {
+    "name": "Trifolium dubium"
+  },
+  {
+    "name": "Trifolium hirtum"
+  },
+  {
+    "name": "Trifolium pratense"
+  },
+  {
+    "name": "Trifolium repens"
+  },
+  {
+    "name": "triticum"
+  },
+  {
+    "name": "Triticum aestivum",
+    "extra_info": "2016"
+  },
+  {
+    "name": "Typha latifolia"
+  },
+  {
+    "name": "Typha sp."
+  },
+  {
+    "name": "Typha spp.",
+    "extra_info": "cattails"
+  },
+  {
+    "name": "uercus alba L."
+  },
+  {
+    "name": "Vicia americana"
+  },
+  {
+    "name": "Xanthium gracile"
+  },
+  {
+    "name": "Yucca elata"
+  },
+  {
+    "name": "Zea mays",
+    "extra_info": "Maize"
+  },
+  {
+    "name": "Zinnia acerosa"
+  }
+]

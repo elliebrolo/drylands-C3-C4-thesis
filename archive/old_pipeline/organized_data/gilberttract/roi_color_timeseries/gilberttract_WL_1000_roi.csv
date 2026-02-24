@@ -1,0 +1,16 @@
+#
+# ROI List for gilberttract
+#
+# Site: gilberttract
+# Veg Type: WL
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2023-01-12
+# Creation Time: 23:58:51
+# Update Date: 2023-01-12
+# Update Time: 23:58:51
+# Description: Emergent wetland vegetation in middle ground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-10-01,05:44:05,9999-12-31,00:00:00,gilberttract_WL_1000_01.tif,gilberttract_2022_01_14_121405.jpg
+

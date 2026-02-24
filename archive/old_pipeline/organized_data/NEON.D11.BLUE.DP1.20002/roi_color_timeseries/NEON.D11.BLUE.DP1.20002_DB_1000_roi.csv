@@ -1,0 +1,17 @@
+#
+# ROI List for NEON.D11.BLUE.DP1.20002
+#
+# Site: NEON.D11.BLUE.DP1.20002
+# Veg Type: DB
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2024-02-01
+# Creation Time: 17:33:00
+# Update Date: 2024-02-01
+# Update Time: 17:33:00
+# Description: Deciduous broadleaf trees in background
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-02-25,00:00:00,2021-06-23,23:59:59,NEON.D11.BLUE.DP1.20002_DB_1000_01.tif,NEON.D11.BLUE.DP1.20002_2021_03_01_120007.jpg
+2021-08-18,00:00:00,9999-12-31,00:00:00,NEON.D11.BLUE.DP1.20002_DB_1000_01.tif,NEON.D11.BLUE.DP1.20002_2021_08_22_120006.jpg
+

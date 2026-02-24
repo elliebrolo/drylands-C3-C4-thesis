@@ -1,0 +1,16 @@
+#
+# ROI List for czdryredlake
+#
+# Site: czdryredlake
+# Veg Type: NV
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2023-08-10
+# Creation Time: 15:46:31
+# Update Date: 2023-08-10
+# Update Time: 15:46:31
+# Description: Playa with no vegetation
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-09-29,12:41:08,9999-12-31,00:00:00,czdryredlake_NV_1000_01.tif,czdryredlake_2022_09_30_121106.jpg
+

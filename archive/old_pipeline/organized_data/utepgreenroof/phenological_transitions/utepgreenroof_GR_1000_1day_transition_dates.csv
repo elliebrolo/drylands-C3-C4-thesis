@@ -1,0 +1,23 @@
+#
+# Transition date estimate for utepgreenroof
+#
+# Site: utepgreenroof
+# Veg Type: GR
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2022
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:32:30
+# Spline RMSE gcc_mean: 0.00118
+# Spline RMSE gcc_50: 0.00115
+# Spline RMSE gcc_75: 0.00112
+# Spline RMSE gcc_90: 0.00119
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+utepgreenroof,GR,1000,rising,gcc_90,2023-05-13,2023-05-15,2023-05-17,2023-04-07,2023-05-14,2023-05-16,2023-05-14,2023-05-17,2023-07-18,0.32346,0.32497,0.32739,0.32321,0.3314
+utepgreenroof,GR,1000,rising,gcc_75,2023-05-14,2023-05-15,2023-05-18,2023-04-09,2023-05-14,2023-05-17,2023-05-15,2023-05-17,2023-08-05,0.32296,0.32366,0.32715,0.32229,0.33067
+utepgreenroof,GR,1000,rising,gcc_50,2023-08-27,2023-09-14,2023-09-20,2023-07-14,2023-08-29,2023-09-19,2023-08-28,2023-09-15,2023-09-22,0.32385,0.3249,0.32725,0.32308,0.33087
+utepgreenroof,GR,1000,falling,gcc_90,2023-01-13,2023-01-12,2023-01-11,2023-01-17,2023-01-17,2023-01-17,2022-12-25,2022-12-25,2022-12-25,0.31887,0.32114,0.33102,0.31846,0.33551
+utepgreenroof,GR,1000,falling,gcc_75,2023-01-13,2023-01-12,2023-01-11,2023-01-17,2023-01-17,2023-01-17,2022-12-25,2022-12-25,2022-12-25,0.32038,0.32251,0.33139,0.31926,0.33469
+utepgreenroof,GR,1000,falling,gcc_50,2023-01-13,2023-01-12,2023-01-11,2023-01-17,2023-01-17,2023-01-17,2022-12-25,2022-12-25,2022-12-25,0.32162,0.32351,0.33158,0.32175,0.33376

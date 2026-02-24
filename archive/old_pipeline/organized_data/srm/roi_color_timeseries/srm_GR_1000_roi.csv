@@ -1,0 +1,18 @@
+#
+# ROI List for srm
+#
+# Site: srm
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2018-08-03
+# Creation Time: 12:04:05
+# Update Date: 2023-01-30
+# Update Time: 13:37:40
+# Description: grasses in the midground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-07-20,11:50:45,2018-07-22,00:00:00,srm_GR_1000_01.tif,srm_2018_07_21_114905.jpg
+2018-07-23,11:49:05,2021-10-26,11:49:12,srm_GR_1000_02.tif,srm_2019_07_27_114905.jpg
+2021-10-27,11:49:07,9999-12-31,00:00:00,srm_GR_1000_03.tif,srm_2023_01_29_114905.jpg
+

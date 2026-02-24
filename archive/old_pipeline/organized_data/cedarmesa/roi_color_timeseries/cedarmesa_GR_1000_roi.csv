@@ -1,0 +1,17 @@
+#
+# ROI List for cedarmesa
+#
+# Site: cedarmesa
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2023-08-31
+# Creation Time: 16:48:13
+# Update Date: 2023-12-10
+# Update Time: 16:20:24
+# Description: Grasses in foreground, avoiding small shrubs
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-05-24,00:00:00,2023-10-24,16:18:04,cedarmesa_GR_1000_01.tif,cedarmesa_2023_05_24_114805.jpg
+2023-10-24,16:18:05,9999-12-31,00:00:00,cedarmesa_GR_1000_02.tif,cedarmesa_2023_10_25_114806.jpg
+

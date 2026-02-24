@@ -1,0 +1,19 @@
+#
+# Transition date estimate for sevMRME10L
+#
+# Site: sevMRME10L
+# Veg Type: GR
+# ROI ID Number: 1000
+# Aggregation period: 3day
+# Year min: 2020
+# Year max: 2020
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:07:46
+# Spline RMSE gcc_mean: 0.00177
+# Spline RMSE gcc_50: 0.00174
+# Spline RMSE gcc_75: 0.00172
+# Spline RMSE gcc_90: 0.00184
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+sevMRME10L,GR,1000,rising,gcc_90,2020-07-26,2020-07-28,2020-08-01,2020-07-25,2020-07-27,2020-07-31,2020-07-27,2020-07-29,2020-08-03,0.36001,0.36262,0.36825,0.35817,0.37784
+sevMRME10L,GR,1000,rising,gcc_75,2020-07-26,2020-07-28,2020-08-02,2020-07-25,2020-07-27,2020-08-01,2020-07-27,2020-07-29,2020-08-03,0.35774,0.36019,0.36659,0.35638,0.37466

@@ -1,0 +1,24 @@
+#
+# 1-day NDVI summary timeseries for kansas
+#
+# Site: kansas
+# Veg Type: GR
+# ROI ID Number: 1000
+# Lat: 39.0561
+# Lon: -95.1907
+# Elev: 333
+# UTC Offset: -6
+# Image Count Threshold: 1
+# Aggregation Period: 1
+# Solar Elevation Min: 10.0
+# Time of Day Min: 00:00:00
+# Time of Day Max: 23:59:59
+# ROI Brightness Min: 100
+# ROI Brightness Max: 665
+# Creation Date: 2023-09-03
+# Creation Time: 10:49:19
+# Update Date: 2023-09-03
+# Update Time: 10:49:20
+#
+date,year,doy,image_count,midday_rgb_filename,midday_ir_filename,midday_ndvi,gcc_90,ndvi_mean,ndvi_std,ndvi_50,ndvi_75,ndvi_90,max_solar_elev,snow_flag,outlierflag_ndvi_mean,outlierflag_ndvi_50,outlierflag_ndvi_75,outlierflag_ndvi_90
+

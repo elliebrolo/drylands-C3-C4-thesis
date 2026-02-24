@@ -1,0 +1,16 @@
+#
+# ROI List for sevmvecreo24ambamb
+#
+# Site: sevmvecreo24ambamb
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: koi_begoi
+# Creation Date: 2023-07-07
+# Creation Time: 16:52:17
+# Update Date: 2023-07-07
+# Update Time: 16:52:17
+# Description: Creosote Bush filling Right Half of FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-06-02,16:03:04,9999-12-31,00:00:00,sevmvecreo24ambamb_SH_1000_01.tif,sevmvecreo24ambamb_2023_06_12_124306.jpg
+

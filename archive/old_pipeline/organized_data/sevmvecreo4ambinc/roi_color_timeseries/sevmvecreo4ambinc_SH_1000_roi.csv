@@ -1,0 +1,16 @@
+#
+# ROI List for sevmvecreo4ambinc
+#
+# Site: sevmvecreo4ambinc
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: koi_begoi
+# Creation Date: 2023-07-07
+# Creation Time: 13:42:30
+# Update Date: 2023-07-07
+# Update Time: 13:42:30
+# Description: Creosotes within Sevilleta Plot
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-06-03,10:02:03,9999-12-31,00:00:00,sevmvecreo4ambinc_SH_1000_01.tif,sevmvecreo4ambinc_2023_06_30_120203.jpg
+

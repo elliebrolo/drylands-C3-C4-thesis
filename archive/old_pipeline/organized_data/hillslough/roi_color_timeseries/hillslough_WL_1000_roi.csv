@@ -1,0 +1,15 @@
+#
+# ROI List for hillslough
+#
+# Site: hillslough
+# Veg Type: WL
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2022-02-17
+# Creation Time: 16:54:24
+# Update Date: 2022-02-17
+# Update Time: 16:54:24
+# Description: grass/agriculture/wetland field
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-03-12,00:00:00,9999-12-31,00:00:00,hillslough_WL_1000_01.tif,hillslough_2021_03_12_121500.jpg

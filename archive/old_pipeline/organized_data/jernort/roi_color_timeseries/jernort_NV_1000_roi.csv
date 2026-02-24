@@ -1,0 +1,17 @@
+#
+# ROI List for jernort
+#
+# Site: jernort
+# Veg Type: NV
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2020-02-13
+# Creation Time: 16:35:00
+# Update Date: 2020-03-03
+# Update Time: 10:56:04
+# Description: Entire canopy including bareground/no veg.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2014-03-04,14:00:19,2016-10-28,12:00:05,jernort_NV_1000_01.tif,jernort_2014_03_04_140019.jpg
+2016-10-29,12:00:07,2018-05-24,12:00:06,jernort_NV_1000_02.tif,jernort_2018_04_14_120005.jpg
+2018-05-24,12:00:07,9999-12-31,23:59:59,jernort_NV_1000_03.tif,jernort_2018_05_24_120006.jpg

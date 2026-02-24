@@ -1,0 +1,15 @@
+#
+# ROI List for bitterbrush001
+#
+# Site: bitterbrush001
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2020-10-21
+# Creation Time: 10:50:00
+# Update Date: 2020-10-21
+# Update Time: 10:50:00
+# Description: Grass in foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2020-09-20,09:30:00,9999-12-31,00:00:00,bitterbrush001_GR_1000_01.tif,bitterbrush001_2020_09_20_121506.jpg

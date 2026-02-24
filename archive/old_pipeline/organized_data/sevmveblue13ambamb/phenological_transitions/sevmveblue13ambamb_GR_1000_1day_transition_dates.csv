@@ -1,0 +1,20 @@
+#
+# Transition date estimate for sevmveblue13ambamb
+#
+# Site: sevmveblue13ambamb
+# Veg Type: GR
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2023
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:08:55
+# Spline RMSE gcc_mean: 0.00134
+# Spline RMSE gcc_50: 0.00063
+# Spline RMSE gcc_75: 0.00069
+# Spline RMSE gcc_90: 0.00095
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+sevmveblue13ambamb,GR,1000,falling,gcc_90,2023-05-15,2023-05-09,2023-04-30,2023-06-27,2023-05-15,2023-05-01,2023-05-09,2023-05-05,2023-04-27,0.33776,0.33858,0.34028,0.33722,0.343
+sevmveblue13ambamb,GR,1000,falling,gcc_75,2023-05-15,2023-05-08,2023-04-30,2023-06-09,2023-05-14,2023-05-01,2023-05-14,2023-05-05,2023-04-28,0.33749,0.33831,0.33987,0.33694,0.34247
+sevmveblue13ambamb,GR,1000,falling,gcc_mean,2023-05-16,2023-05-09,2023-04-30,2023-05-20,2023-05-14,2023-05-01,2023-05-15,2023-05-06,2023-04-28,0.33701,0.33777,0.33937,0.33659,0.34185

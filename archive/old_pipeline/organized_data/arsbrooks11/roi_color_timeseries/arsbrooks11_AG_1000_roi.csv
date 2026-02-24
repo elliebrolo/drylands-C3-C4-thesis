@@ -1,0 +1,16 @@
+#
+# ROI List for arsbrooks11
+#
+# Site: arsbrooks11
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2019-11-26
+# Creation Time: 10:26:24
+# Update Date: 2019-11-26
+# Update Time: 10:26:24
+# Description: AG land cover type.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-07-11,12:07:05,9999-12-31,00:00:00,arsbrooks11_AG_1000_01.tif,arsbrooks11_2019_07_11_120705.jpg
+

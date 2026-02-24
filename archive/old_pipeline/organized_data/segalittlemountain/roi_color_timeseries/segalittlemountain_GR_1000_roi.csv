@@ -1,0 +1,16 @@
+#
+# ROI List for segalittlemountain
+#
+# Site: segalittlemountain
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2018-08-07
+# Creation Time: 09:29:21
+# Update Date: 2018-08-07
+# Update Time: 09:29:21
+# Description: foreground grass, left corner
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2016-04-02,12:14:12,9999-12-31,00:00:00,segalittlemountain_GR_1000_01.tif,segalittlemountain_2016_04_02_121412.jpg
+

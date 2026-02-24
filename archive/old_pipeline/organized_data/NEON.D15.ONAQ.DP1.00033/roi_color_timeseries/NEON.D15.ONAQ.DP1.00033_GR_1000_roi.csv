@@ -1,0 +1,16 @@
+#
+# ROI List for NEON.D15.ONAQ.DP1.00033
+#
+# Site: NEON.D15.ONAQ.DP1.00033
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-11-20
+# Creation Time: 13:05:41
+# Update Date: 2019-11-20
+# Update Time: 13:05:41
+# Description: grasses in the foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2016-12-19,12:00:05,9999-12-31,00:00:00,NEON.D15.ONAQ.DP1.00033_GR_1000_01.tif,NEON.D15.ONAQ.DP1.00033_2017_04_20_120006.jpg
+

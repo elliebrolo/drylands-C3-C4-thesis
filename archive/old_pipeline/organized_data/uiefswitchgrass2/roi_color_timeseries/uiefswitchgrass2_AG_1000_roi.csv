@@ -1,0 +1,16 @@
+#
+# ROI List for uiefswitchgrass2
+#
+# Site: uiefswitchgrass2
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-10-28
+# Creation Time: 16:26:48
+# Update Date: 2019-10-28
+# Update Time: 16:26:48
+# Description: sideview AG
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-08-31,11:47:05,9999-12-31,00:00:00,uiefswitchgrass2_AG_1000_01.tif,uiefswitchgrass2_2018_08_31_114705.jpg
+

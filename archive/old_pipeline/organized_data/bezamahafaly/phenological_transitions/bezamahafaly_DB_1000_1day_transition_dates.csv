@@ -1,0 +1,21 @@
+#
+# Transition date estimate for bezamahafaly
+#
+# Site: bezamahafaly
+# Veg Type: DB
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2023
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:02:43
+# Spline RMSE gcc_mean: 0.00104
+# Spline RMSE gcc_50: 0.00056
+# Spline RMSE gcc_75: 0.00051
+# Spline RMSE gcc_90: 0.00074
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+bezamahafaly,DB,1000,rising,gcc_90,2023-08-18,2023-08-22,2023-08-27,2023-08-17,2023-08-21,2023-08-26,2023-08-20,2023-08-23,2023-08-28,0.34896,0.35204,0.35692,0.3475,0.36582
+bezamahafaly,DB,1000,rising,gcc_75,2023-08-18,2023-08-22,2023-08-26,2023-08-17,2023-08-21,2023-08-25,2023-08-20,2023-08-23,2023-08-27,0.34834,0.3511,0.35614,0.34673,0.36447
+bezamahafaly,DB,1000,rising,gcc_50,2023-08-18,2023-08-21,2023-08-26,2023-08-17,2023-08-20,2023-08-25,2023-08-20,2023-08-22,2023-08-27,0.34678,0.34935,0.35527,0.34547,0.36359
+bezamahafaly,DB,1000,rising,gcc_mean,2023-08-19,2023-08-21,2023-08-26,2023-08-18,2023-08-20,2023-08-25,2023-08-20,2023-08-23,2023-08-27,0.34717,0.34883,0.35423,0.34558,0.36152

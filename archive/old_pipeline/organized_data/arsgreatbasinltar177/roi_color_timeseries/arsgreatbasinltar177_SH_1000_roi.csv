@@ -1,0 +1,16 @@
+#
+# ROI List for arsgreatbasinltar177
+#
+# Site: arsgreatbasinltar177
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2019-12-06
+# Creation Time: 10:33:02
+# Update Date: 2019-12-06
+# Update Time: 10:33:02
+# Description: SH vegetation type in foreground.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-04-03,12:16:07,2022-08-08,23:59:59,arsgreatbasinltar177_SH_1000_01.tif,arsgreatbasinltar177_2019_07_24_120113.jpg
+

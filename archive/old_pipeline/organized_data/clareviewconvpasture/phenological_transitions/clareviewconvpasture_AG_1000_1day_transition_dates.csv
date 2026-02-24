@@ -1,0 +1,23 @@
+#
+# Transition date estimate for clareviewconvpasture
+#
+# Site: clareviewconvpasture
+# Veg Type: AG
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2023
+# Year max: 2024
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:08:21
+# Spline RMSE gcc_mean: 0.00913
+# Spline RMSE gcc_50: 0.0091
+# Spline RMSE gcc_75: 0.00831
+# Spline RMSE gcc_90: 0.00884
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+clareviewconvpasture,AG,1000,rising,gcc_90,2023-08-21,2023-08-29,2023-09-02,2023-08-18,2023-08-28,2023-09-01,2023-08-22,2023-09-01,2023-09-04,0.45553,0.46147,0.47337,0.45161,0.49316
+clareviewconvpasture,AG,1000,rising,gcc_75,2023-08-22,2023-08-30,2023-09-03,2023-08-19,2023-08-29,2023-09-02,2023-08-23,2023-09-01,2023-09-24,0.45408,0.45794,0.47318,0.45115,0.49091
+clareviewconvpasture,AG,1000,rising,gcc_50,2023-08-29,2023-08-31,2023-09-03,2023-08-20,2023-08-30,2023-09-02,2023-08-30,2023-09-02,2023-09-24,0.44856,0.45489,0.46846,0.44524,0.48562
+clareviewconvpasture,AG,1000,rising,gcc_mean,2023-08-29,2023-08-31,2023-09-03,2023-08-20,2023-08-30,2023-09-02,2023-08-30,2023-09-02,2023-09-24,0.44719,0.45304,0.46483,0.44395,0.48193
+clareviewconvpasture,AG,1000,falling,gcc_90,2023-05-27,2023-05-25,2023-05-23,2023-05-30,2023-05-26,2023-05-24,2023-05-25,2023-05-23,2023-05-22,0.45915,0.46626,0.48168,0.45442,0.50878
+clareviewconvpasture,AG,1000,falling,gcc_mean,2023-12-31,2023-12-30,2023-12-29,2024-01-01,2023-12-31,2023-12-30,2023-12-29,2023-12-29,2023-12-28,0.44715,0.46299,0.47456,0.4537,0.49141

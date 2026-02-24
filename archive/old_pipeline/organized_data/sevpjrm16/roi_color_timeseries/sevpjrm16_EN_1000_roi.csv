@@ -1,0 +1,17 @@
+#
+# ROI List for sevpjrm16
+#
+# Site: sevpjrm16
+# Veg Type: EN
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2020-03-20
+# Creation Time: 15:51:09
+# Update Date: 2020-03-26
+# Update Time: 17:33:43
+# Description: canopy level EN
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-12-15,14:20:06,2020-03-10,00:00:00,sevpjrm16_EN_1000_01.tif,sevpjrm16_2019_12_15_142006.jpg
+2020-03-12,14:20:06,9999-12-31,00:00:00,sevpjrm16_EN_1000_02.tif,sevpjrm16_2020_03_23_115006.jpg
+

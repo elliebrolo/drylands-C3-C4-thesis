@@ -1,0 +1,16 @@
+#
+# ROI List for uiefmaize2
+#
+# Site: uiefmaize2
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-10-28
+# Creation Time: 16:23:07
+# Update Date: 2019-10-28
+# Update Time: 16:23:07
+# Description: agriculture sideview
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-08-31,12:02:05,9999-12-31,00:00:00,uiefmaize2_AG_1000_01.tif,uiefmaize2_2018_08_31_120205.jpg
+

@@ -1,0 +1,18 @@
+#
+# NDVI statistics timeseries for eastend2
+#
+# Site: eastend2
+# Veg Type: WL
+# ROI ID Number: 1000
+# Lat: 38.10273
+# Lon: -121.641318
+# Elev: -5
+# UTC Offset: -8
+# Resize Flag: False
+# Version: 1
+# Creation Date: 2024-03-15
+# Creation Time: 09:22:58
+# Update Date: 2024-03-15
+# Update Time: 09:22:58
+#
+date,local_std_time,doy,filename_rgb,filename_ir,solar_elev,exposure_rgb,exposure_ir,mask_index,r_mean,g_mean,b_mean,ir_mean,ir_std,ir_5_qtl,ir_10_qtl,ir_25_qtl,ir_50_qtl,ir_75_qtl,ir_90_qtl,ir_95_qtl,gcc,Y,Z_prime,R_prime,Y_prime,X_prime,NDVI_c

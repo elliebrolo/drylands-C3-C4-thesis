@@ -1,0 +1,16 @@
+#
+# ROI List for westpond2
+#
+# Site: westpond2
+# Veg Type: WL
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2024-05-14
+# Creation Time: 17:26:38
+# Update Date: 2024-05-14
+# Update Time: 17:26:38
+# Description: wetland plants in the foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-01-18,15:15:00,9999-12-31,00:00:00,westpond2_WL_1000_01.tif,westpond2_2023_01_18_151500.jpg
+

@@ -1,0 +1,16 @@
+#
+# ROI List for butte
+#
+# Site: butte
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2018-04-02
+# Creation Time: 16:46:12
+# Update Date: 2018-06-07
+# Update Time: 11:31:12
+# Description: grassland in the foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2008-04-01,12:00:33,2020-04-20,00:00:00,butte_GR_1000_01.tif,butte_2008_04_01_120033.jpg
+

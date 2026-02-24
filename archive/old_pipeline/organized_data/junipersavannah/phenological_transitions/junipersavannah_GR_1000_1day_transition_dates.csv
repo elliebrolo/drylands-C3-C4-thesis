@@ -1,0 +1,23 @@
+#
+# Transition date estimate for junipersavannah
+#
+# Site: junipersavannah
+# Veg Type: GR
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2021
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:29:02
+# Spline RMSE gcc_mean: 0.00112
+# Spline RMSE gcc_50: 0.00118
+# Spline RMSE gcc_75: 0.00134
+# Spline RMSE gcc_90: 0.00155
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+junipersavannah,GR,1000,rising,gcc_90,2022-08-02,2022-08-04,2022-08-07,2022-07-25,2022-08-03,2022-08-06,2022-08-03,2022-08-05,2022-08-09,0.33687,0.33872,0.34348,0.33534,0.35157
+junipersavannah,GR,1000,falling,gcc_90,2023-09-19,2023-09-09,2023-09-07,2023-09-22,2023-09-22,2023-09-22,2023-09-03,2023-09-03,2023-09-03,0.32885,0.33509,0.34196,0.33062,0.3518
+junipersavannah,GR,1000,falling,gcc_90,2021-07-15,2021-07-14,2021-07-13,2022-03-04,2022-03-04,2022-03-04,2021-07-09,2021-07-09,2021-07-09,0.33162,0.33974,0.35077,0.33231,0.36339
+junipersavannah,GR,1000,falling,gcc_75,2023-09-18,2023-09-09,2023-09-06,2023-09-22,2023-09-22,2023-09-22,2023-09-03,2023-09-03,2023-09-03,0.33198,0.33363,0.34475,0.32983,0.3592
+junipersavannah,GR,1000,falling,gcc_50,2023-09-18,2023-09-09,2023-09-07,2023-09-22,2023-09-22,2023-09-22,2023-09-03,2023-09-03,2023-09-03,0.33071,0.33206,0.34231,0.32854,0.35414
+junipersavannah,GR,1000,falling,gcc_mean,2023-09-18,2023-09-09,2023-09-06,2023-09-22,2023-09-22,2023-09-22,2023-09-03,2023-09-03,2023-09-03,0.33146,0.33249,0.34373,0.32891,0.35513

@@ -1,0 +1,16 @@
+#
+# ROI List for jernovel
+#
+# Site: jernovel
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2022-02-17
+# Creation Time: 15:55:49
+# Update Date: 2022-02-17
+# Update Time: 15:55:49
+# Description: MUPO grass in the jernovel foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-02-20,16:11:56,9999-12-31,23:59:59,jernovel_GR_1000_01.tif,jernovel_2019_03_07_115805.jpg
+

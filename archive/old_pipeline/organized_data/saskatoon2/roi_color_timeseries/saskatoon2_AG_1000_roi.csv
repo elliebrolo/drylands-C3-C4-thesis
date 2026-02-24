@@ -1,0 +1,16 @@
+#
+# ROI List for saskatoon2
+#
+# Site: saskatoon2
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2023-08-11
+# Creation Time: 13:49:36
+# Update Date: 2023-08-11
+# Update Time: 13:49:36
+# Description: Field scale AG
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-05-17,16:34:05,9999-12-31,00:00:00,saskatoon2_AG_1000_01.tif,saskatoon2_2022_07_15_123405.jpg
+

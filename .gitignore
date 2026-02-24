@@ -14,14 +14,10 @@ __pycache__/
 
 # Data
 data/raw/
-data/era5/
 *.nc
 *.tif
-*.csv
 
 # Output
-output/
-plots/
 
 # OS
 .DS_Store

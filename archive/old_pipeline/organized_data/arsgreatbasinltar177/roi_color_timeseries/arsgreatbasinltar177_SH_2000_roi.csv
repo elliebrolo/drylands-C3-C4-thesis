@@ -1,0 +1,16 @@
+#
+# ROI List for arsgreatbasinltar177
+#
+# Site: arsgreatbasinltar177
+# Veg Type: SH
+# ROI ID Number: 2000
+# Owner: oscarz
+# Creation Date: 2024-01-16
+# Creation Time: 16:10:00
+# Update Date: 2024-01-16
+# Update Time: 16:10:00
+# Description: SH vegetation type in foreground (camera now running PIT)
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-08-25,00:00:00,9999-12-31,00:00:00,arsgreatbasinltar177_SH_2000_01.tif,arsgreatbasinltar177_2022_08_25_130005.jpg
+

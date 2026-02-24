@@ -1,0 +1,16 @@
+#
+# ROI List for cafboydsouthltar01
+#
+# Site: cafboydsouthltar01
+# Veg Type: AG
+# ROI ID Number: 2000
+# Owner: tmilliman
+# Creation Date: 2022-05-06
+# Creation Time: 13:43:39
+# Update Date: 2022-05-06
+# Update Time: 13:43:39
+# Description: Resume AG timeseries after camera back on line.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-04-30,00:00:00,9999-12-31,23:59:59,cafboydsouthltar01_AG_2000_01.tif,cafboydsouthltar01_2022_04_30_115305.jpg
+

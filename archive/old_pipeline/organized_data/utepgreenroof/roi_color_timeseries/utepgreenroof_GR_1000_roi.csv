@@ -1,0 +1,18 @@
+#
+# ROI List for utepgreenroof
+#
+# Site: utepgreenroof
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: zakv
+# Creation Date: 2022-02-26
+# Creation Time: 19:18:51
+# Update Date: 2023-11-18
+# Update Time: 22:32:04
+# Description: Foreground areas
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-01-13,00:00:00,2023-08-04,11:04:16,utepgreenroof_GR_1000_01.tif,utepgreenroof_2022_01_13_120616.jpg
+2023-08-04,14:00:02,2023-09-20,23:59:59,utepgreenroof_GR_1000_02.tif,utepgreenroof_2023_08_05_120016.jpg
+2023-09-21,17:00:14,9999-12-31,00:00:00,utepgreenroof_GR_1000_03.tif,utepgreenroof_2023_09_22_120016.jpg
+

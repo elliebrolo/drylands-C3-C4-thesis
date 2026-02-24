@@ -1,0 +1,16 @@
+#
+# ROI List for bezamahafaly
+#
+# Site: bezamahafaly
+# Veg Type: EB
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2024-03-26
+# Creation Time: 14:15:27
+# Update Date: 2024-03-26
+# Update Time: 14:15:27
+# Description: Background riparian trees
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-07-04,12:15:06,9999-12-31,00:00:00,bezamahafaly_EB_1000_01.tif,bezamahafaly_2023_07_04_121506.jpg
+

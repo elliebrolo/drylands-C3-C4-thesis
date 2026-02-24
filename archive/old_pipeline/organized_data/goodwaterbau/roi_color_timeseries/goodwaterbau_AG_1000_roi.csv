@@ -1,0 +1,16 @@
+#
+# ROI List for goodwaterbau
+#
+# Site: goodwaterbau
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2018-12-21
+# Creation Time: 13:08:55
+# Update Date: 2018-12-21
+# Update Time: 13:08:55
+# Description: agriculture in the background
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-10-02,11:53:18,9999-12-31,00:00:00,goodwaterbau_AG_1000_01.tif,goodwaterbau_2018_10_02_115318.jpg
+

@@ -1,0 +1,16 @@
+#
+# ROI List for riverton
+#
+# Site: riverton
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2022-02-23
+# Creation Time: 13:21:00
+# Update Date: 2022-02-23
+# Update Time: 13:21:01
+# Description: grass in foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2020-11-12,15:30:30,9999-12-31,00:00:00,riverton_GR_1000_01.tif,riverton_2020_11_18_114805.jpg
+

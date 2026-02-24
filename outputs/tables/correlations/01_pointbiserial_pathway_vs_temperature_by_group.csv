@@ -1,0 +1,23 @@
+group_col,group_value,n_sites,x_var,y_var,method,r,p_value
+__GLOBAL__,__GLOBAL__,74,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),0.2630228851245397,0.023567154842507772
+__GLOBAL__,__GLOBAL__,74,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),0.19481152190026824,0.09625661764054945
+koeppen_geiger,Aw,1,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Aw,1,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,BSk,23,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),0.2588090633694845,0.23308990559014017
+koeppen_geiger,BSk,23,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),-0.2078869582422836,0.34117461618940964
+koeppen_geiger,BWk,3,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),-0.5429642821356818,0.6346037857870522
+koeppen_geiger,BWk,3,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),-0.26262965184155657,0.8308205136450045
+koeppen_geiger,Cfa,7,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),0.18207967120616142,0.6959902977854745
+koeppen_geiger,Cfa,7,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),0.297842143434024,0.5164931242052495
+koeppen_geiger,Cfb,4,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Cfb,4,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Csa,13,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Csa,13,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Csb,9,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Csb,9,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Dfa,1,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Dfa,1,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Dfb,7,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),0.2004975951437219,0.6664246799067111
+koeppen_geiger,Dfb,7,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),0.431569418088522,0.3336233575604491
+koeppen_geiger,Dfc,6,t2m_hottest_month_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,
+koeppen_geiger,Dfc,6,t2m_annual_range_c,"is_c4 (C4=1, C3=0)",point_biserial (pearson on 0/1),,

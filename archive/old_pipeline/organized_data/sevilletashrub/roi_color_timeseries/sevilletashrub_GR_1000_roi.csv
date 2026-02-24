@@ -1,0 +1,17 @@
+#
+# ROI List for sevilletashrub
+#
+# Site: sevilletashrub
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2024-04-23
+# Creation Time: 16:25:56
+# Update Date: 2024-04-23
+# Update Time: 16:25:56
+# Description: Grasses growing in center of FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2014-10-29,14:00:00,2015-01-08,23:59:59,sevilletashrub_GR_1000_01.tif,sevilletashrub_2014_10_29_140006.jpg
+2015-01-09,00:00:00,9999-12-31,00:00:00,sevilletashrub_GR_1000_02.tif,sevilletashrub_2015_01_09_073005.jpg
+

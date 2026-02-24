@@ -1,0 +1,5 @@
+Photosynthetic_Type,peak_doy_mean,peak_doy_std,peak_doy_median,peaks_per_site_year_mean,peaks_per_site_year_std,peaks_per_site_year_median,MAT_mean,MAT_std,MAT_median,MAP_mean,MAP_std,MAP_median
+C3-dominant,209.46,49.88,212.0,2.56,1.33,2.0,11.84,4.61,12.65,496.59,233.98,420.0
+C4-dominant,224.83,41.89,234.0,2.69,1.27,3.0,12.94,3.87,13.2,577.76,347.43,395.0
+Mixed,228.33,37.16,231.0,2.52,1.04,2.0,12.19,4.63,11.0,488.33,270.58,377.0
+Unknown,212.5,42.93,215.0,2.41,1.11,2.0,10.91,4.67,10.5,621.64,295.63,529.0

@@ -1,0 +1,16 @@
+#
+# ROI List for sevmveblue9redamb
+#
+# Site: sevmveblue9redamb
+# Veg Type: GR
+# ROI ID Number: 2000
+# Owner: oscarz
+# Creation Date: 2023-08-07
+# Creation Time: 10:44:00
+# Update Date: 2023-08-07
+# Update Time: 10:44:00
+# Description: Drought experiment plot - entire FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-06-03,10:22:34,9999-12-31,00:00:00,sevmveblue9redamb_GR_2000_01.tif,sevmveblue9redamb_2023_06_03_122234.jpg
+

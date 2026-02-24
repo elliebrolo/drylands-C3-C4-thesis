@@ -1,0 +1,4 @@
+photo_pathway,n_sites,pct_flip_any,mean_flips,median_flips
+C3,64,82.8125,0.828125,1.0
+C4,10,70.0,0.7,1.0
+Mixed,25,68.0,0.68,1.0

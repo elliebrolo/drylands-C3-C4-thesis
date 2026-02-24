@@ -1,0 +1,1040 @@
+[
+  {
+    "name": "Acacia constricta",
+    "AccSpeciesID": 200172,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Acacia rovumae",
+    "AccSpeciesID": 607,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Acer Saccharum Marsh.",
+    "AccSpeciesID": 868,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Achillea millefolium",
+    "AccSpeciesID": 909,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Agropyron cristatum",
+    "AccSpeciesID": 1833,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Agropyron dasystachyum",
+    "AccSpeciesID": 59263,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Agropyron smithii",
+    "AccSpeciesID": 59263,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Alhagi  ssp.",
+    "AccSpeciesID": 404606,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Allenrolfia occidentalis",
+    "AccSpeciesID": 2493,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Alluaudia procera",
+    "AccSpeciesID": 2694,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "CAM"
+  },
+  {
+    "name": "Alnus incana",
+    "AccSpeciesID": 2712,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Andropogon gerardii",
+    "extra_info": "Big bluestem",
+    "AccSpeciesID": 3565,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Aristida adscensionis",
+    "AccSpeciesID": 4718,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Aristida purpurea",
+    "AccSpeciesID": 4931,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Aristida spp.",
+    "AccSpeciesID": 59055,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "needlegrass, wiregrass"
+  },
+  {
+    "name": "Artemesia frigida",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Artemesia tridentata var Wyomingensis",
+    "AccSpeciesID": 204645,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Wyoming big sagebrush"
+  },
+  {
+    "name": "Artemisia absinthium",
+    "AccSpeciesID": 5155,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Artemisia arbuscula",
+    "AccSpeciesID": 5163,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Artemisia tridentata",
+    "AccSpeciesID": 5251,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Artemisia tridentata ssp. tridentata",
+    "AccSpeciesID": 5240,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "basin big sagebrush"
+  },
+  {
+    "name": "Artemisia tridentata ssp. vaseyana",
+    "AccSpeciesID": 5240,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "mountain big sagebrush"
+  },
+  {
+    "name": "Berlandiera lyrata",
+    "AccSpeciesID": 64264,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Bothriochloa ischaemum",
+    "AccSpeciesID": 7845,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "yellow bluestem"
+  },
+  {
+    "name": "Bothriochloa saccharoides",
+    "AccSpeciesID": 7855,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4",
+    "Common_name": " B. saccharoides"
+  },
+  {
+    "name": "Bouteloua curtipendula",
+    "AccSpeciesID": 7905,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "sideoats grama"
+  },
+  {
+    "name": "Bouteloua eriopoda",
+    "AccSpeciesID": 7909,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Bouteloua gracilis",
+    "AccSpeciesID": 7911,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "black grama"
+  },
+  {
+    "name": "Bouteloua rigidiseta",
+    "AccSpeciesID": 7923,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "black grama"
+  },
+  {
+    "name": "Bouteloua sp.",
+    "AccSpeciesID": 59884,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Brachypodium distachyon",
+    "AccSpeciesID": 8141,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Brassica napus",
+    "AccSpeciesID": 8255,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Rapeseed, canola"
+  },
+  {
+    "name": "Bromus inermis",
+    "AccSpeciesID": 8455,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Bromus inermus",
+    "AccSpeciesID": 59784,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Bromus rubens",
+    "AccSpeciesID": 8526,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Bromus tectorum",
+    "AccSpeciesID": 8548,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Calylophus hartwegii",
+    "AccSpeciesID": 412116,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Carex filifolia",
+    "AccSpeciesID": 10456,
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Threadleaf sedge"
+  },
+  {
+    "name": "Carex. sp.",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Carya ovata",
+    "AccSpeciesID": 10839,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Shagbark hickory"
+  },
+  {
+    "name": "Celtis occidentalis",
+    "AccSpeciesID": 11497,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Hackberry"
+  },
+  {
+    "name": "Centaurea macula",
+    "AccSpeciesID": 11623,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "Unknown"
+  },
+  {
+    "name": "Ceratocephala testiculata",
+    "AccSpeciesID": 11816,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "bur buttercup, curveseed butterwort"
+  },
+  {
+    "name": "Cicer arietinum",
+    "AccSpeciesID": 12906,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Cirsium arvense",
+    "AccSpeciesID": 13016,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Commiphora spp.",
+    "AccSpeciesID": 14137,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Coreopsis tripteris",
+    "Common_name": "Tall tickseed, tall coreopsis",
+    "AccSpeciesID": 66890,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Crataegus chrysocarpa",
+    "AccSpeciesID": 15064,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "fireberry hawthorn"
+  },
+  {
+    "name": "Croton monanthygynus",
+    "AccSpeciesID": 15589,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "prairie tea"
+  },
+  {
+    "name": "Cynodon dactylon",
+    "AccSpeciesID": 16277,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "bermudagrass"
+  },
+  {
+    "name": "Desmodium sessilifolium",
+    "AccSpeciesID": 80954,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Sessile tick-clover"
+  },
+  {
+    "name": "Dichelostemma volubile",
+    "AccSpeciesID": 81093,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "Unknown"
+  },
+  {
+    "name": "Distichlis spicata",
+    "AccSpeciesID": 18978,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Elaeagnus commutata",
+    "AccSpeciesID": 19916,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Elymus canadensis",
+    "extra_info": "Canada wild rye",
+    "AccSpeciesID": 20242,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Ephedra viridis",
+    "AccSpeciesID": 20774,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Eragrostis lehmanniana",
+    "AccSpeciesID": 21155,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Eragrostis spp.",
+    "AccSpeciesID": 57991,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Ericameria nauseousa",
+    "AccSpeciesID": 425261,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "rubber rabbitbrush"
+  },
+  {
+    "name": "Erodium botrys",
+    "AccSpeciesID": 21897,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Eucalyptus urophylla",
+    "extra_info": "commercial clone",
+    "AccSpeciesID": 22874,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "Unknown"
+  },
+  {
+    "name": "Euphorbia spp.",
+    "AccSpeciesID": 23590,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "Mixed"
+  },
+  {
+    "name": "Festuca idahoensis",
+    "AccSpeciesID": 24380,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Flourensia cernua",
+    "AccSpeciesID": 25126,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Gaillardia pulchella",
+    "AccSpeciesID": 25422,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Indian Blanket"
+  },
+  {
+    "name": "Geum triflorum",
+    "AccSpeciesID": 26150,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Glycine max",
+    "Common_name": "Soybean, glycine mas",
+    "AccSpeciesID": 26507,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Gutierrezia texana",
+    "AccSpeciesID": 27293,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Texas broomweed"
+  },
+  {
+    "name": "Helianthus annuus",
+    "Common_name": "Sunflower",
+    "AccSpeciesID": 28128,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Helianthus grosseserratus",
+    "Common_name": "Sawtooth sunflower",
+    "AccSpeciesID": 28139,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Heliopsis helianthoides",
+    "Common_name": "Early sunflower",
+    "AccSpeciesID": 28340,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Hesperostipa comata",
+    "AccSpeciesID": 429693,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "needle-and-thread grass"
+  },
+  {
+    "name": "Hypochaeris glabra",
+    "AccSpeciesID": 30049,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Isocoma drummondii",
+    "AccSpeciesID": 31146,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Juniperus ashei",
+    "AccSpeciesID": 31548,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Ashe juniper"
+  },
+  {
+    "name": "Juniperus monosperma",
+    "AccSpeciesID": 31572,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Juniperus osteosperma",
+    "AccSpeciesID": 31577,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Juniperus virginiana L.",
+    "AccSpeciesID": 31593,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Eastern redcedar"
+  },
+  {
+    "name": "Kochia scoparia",
+    "AccSpeciesID": 31898,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Koeleria cristata",
+    "AccSpeciesID": 61255,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "prairie Junegrass"
+  },
+  {
+    "name": "Krascheninnikovia lanata",
+    "AccSpeciesID": 32030,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Larrea tridentada",
+    "AccSpeciesID": 32387,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Linaria vulgaris",
+    "AccSpeciesID": 33555,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Lolium multiflorum",
+    "AccSpeciesID": 34016,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Lolium perenne",
+    "AccSpeciesID": 34017,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Lupinus sp.",
+    "AccSpeciesID": 34461,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Medicago sativa",
+    "AccSpeciesID": 35846,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "alfalfa"
+  },
+  {
+    "name": "Melilotus officinalis",
+    "AccSpeciesID": 36129,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Miscanthus x giganteus",
+    "AccSpeciesID": 61164,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "conifer",
+    "Common_name": "mixed conifer",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Muhlenbergia porteri",
+    "AccSpeciesID": 37404,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Muhlenbergia richardsonis",
+    "AccSpeciesID": 37408,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Nassella leuchotricha",
+    "AccSpeciesID": 440143,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Texas wintergrass"
+  },
+  {
+    "name": "Native tallgrass prairie",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "big bluestem, little bluestem, switchgrass, indiangrass"
+  },
+  {
+    "name": "Opuntia sp.",
+    "AccSpeciesID": 39120,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "CAM"
+  },
+  {
+    "name": "Oryza sativa",
+    "AccSpeciesID": 39381,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "rice"
+  },
+  {
+    "name": "Panicum virgatum",
+    "AccSpeciesID": 40121,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Parthenium incanum",
+    "AccSpeciesID": 40424,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Pennisetum ciliare",
+    "AccSpeciesID": 40848,
+    "matched_using": "genus first species fallback",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "buffelgrass"
+  },
+  {
+    "name": "Penstemon sp.",
+    "AccSpeciesID": 444674,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Phalaris arundinaceae",
+    "AccSpeciesID": 445245,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "reed canarygrass"
+  },
+  {
+    "name": "Pinus Edulis",
+    "AccSpeciesID": 42119,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Pinus monophylla",
+    "AccSpeciesID": 42153,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Pinus ponderosa",
+    "AccSpeciesID": 42168,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "ponderosa pine"
+  },
+  {
+    "name": "Pisum sativum",
+    "AccSpeciesID": 42360,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "pea"
+  },
+  {
+    "name": "Plantago lanceolata",
+    "AccSpeciesID": 42541,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Pleuraphis mutica",
+    "AccSpeciesID": 29139,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Poa pratensis",
+    "AccSpeciesID": 42870,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Poa secunda",
+    "AccSpeciesID": 42879,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Populus fremonti",
+    "AccSpeciesID": 43507,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Populus fremontii",
+    "AccSpeciesID": 43530,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Populus tremuloides",
+    "AccSpeciesID": 43533,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Prosopis glandulosa",
+    "AccSpeciesID": 44133,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Prosopis pallida",
+    "AccSpeciesID": 44140,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3?"
+  },
+  {
+    "name": "Prosopis velutina",
+    "AccSpeciesID": 44150,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Pseudoroegneria spicata",
+    "AccSpeciesID": 449076,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "bluebunch Wheat grass"
+  },
+  {
+    "name": "Purshia stansburiana",
+    "AccSpeciesID": 45118,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Quercus douglasii",
+    "AccSpeciesID": 45363,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "blue oak"
+  },
+  {
+    "name": "Quercus marilandica",
+    "AccSpeciesID": 45428,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Blackjack Oak"
+  },
+  {
+    "name": "Quercus velutina Lam.",
+    "AccSpeciesID": 45487,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Black oak"
+  },
+  {
+    "name": "Quercus virginiana",
+    "AccSpeciesID": 45503,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "live oak"
+  },
+  {
+    "name": "Ratibida pinnata",
+    "extra_info": "Yellow coneflower",
+    "AccSpeciesID": 45820,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Rudbeckia subtomentosa",
+    "extra_info": "Sweet blackeyed Susan",
+    "AccSpeciesID": 71129,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "sweet black-eyed Susan"
+  },
+  {
+    "name": "Salix sp.",
+    "AccSpeciesID": 47940,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Salvadora augustifolia",
+    "AccSpeciesID": 451822,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Schizachyrium scoparium",
+    "extra_info": "Little bluestem",
+    "AccSpeciesID": 48859,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Schoenoplectus acutus",
+    "AccSpeciesID": 64857,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "hardstem bulrush"
+  },
+  {
+    "name": "Scleropogon brevifolius",
+    "AccSpeciesID": 49175,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Senecio sp.",
+    "AccSpeciesID": 49620,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Solidago rigida",
+    "extra_info": "Stiff goldenrod",
+    "AccSpeciesID": 50893,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Sorghastrum nutans",
+    "AccSpeciesID": 51135,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Sorghum bicolor",
+    "AccSpeciesID": 51142,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Sporobolis spp",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "Sporobolus spp."
+  },
+  {
+    "name": "Sporobolus flexosus",
+    "AccSpeciesID": 64898,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Sporobolus R.",
+    "AccSpeciesID": 263523,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4"
+  },
+  {
+    "name": "Sporobolus spp.",
+    "AccSpeciesID": 60218,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Stipa comata",
+    "AccSpeciesID": 51870,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "needle-and-thread grass"
+  },
+  {
+    "name": "Stipa viridula",
+    "AccSpeciesID": 60763,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "green needlegrass"
+  },
+  {
+    "name": "Symphoricarpos occidentalis",
+    "AccSpeciesID": 52516,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Symphoricarpos orbiculatus",
+    "AccSpeciesID": 52517,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "coralberry"
+  },
+  {
+    "name": "Symphoricarpos oreophilus var. utahensis",
+    "AccSpeciesID": 390125,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "mountain snowberry"
+  },
+  {
+    "name": "Tamarindus indica",
+    "AccSpeciesID": 52970,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Tamarix sp.",
+    "AccSpeciesID": 52996,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Tamarix spp.",
+    "AccSpeciesID": 52996,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Thelesperma filifolium",
+    "AccSpeciesID": 71962,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "stiff greenthread"
+  },
+  {
+    "name": "Thymophylla pentachaeta",
+    "AccSpeciesID": 54228,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Trifolium ambiguum",
+    "AccSpeciesID": 54922,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Kura clover"
+  },
+  {
+    "name": "Trifolium ambiguum L.",
+    "AccSpeciesID": 55007,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Trifolium dubium",
+    "AccSpeciesID": 54945,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Trifolium hirtum",
+    "AccSpeciesID": 54955,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Trifolium pratense",
+    "AccSpeciesID": 54991,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "Trifolium repens",
+    "AccSpeciesID": 54998,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  },
+  {
+    "name": "triticum",
+    "AccSpeciesID": 60529,
+    "matched_using": "genus sp fallback",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "wheat"
+  },
+  {
+    "name": "Triticum aestivum",
+    "extra_info": "2016",
+    "AccSpeciesID": 55224,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "wheat"
+  },
+  {
+    "name": "Typha latifolia",
+    "AccSpeciesID": 55399,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "broadleaf cattail"
+  },
+  {
+    "name": "Typha sp.",
+    "AccSpeciesID": 55405,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Cattail"
+  },
+  {
+    "name": "Typha spp.",
+    "extra_info": "cattails",
+    "AccSpeciesID": 55405,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Cattail, bulrush"
+  },
+  {
+    "name": "uercus alba L.",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "white oak"
+  },
+  {
+    "name": "Vicia americana",
+    "AccSpeciesID": 56348,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "American vetch"
+  },
+  {
+    "name": "Xanthium gracile",
+    "AccSpeciesID": 461448,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "common cocklebur"
+  },
+  {
+    "name": "Yucca elata",
+    "AccSpeciesID": 57350,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3",
+    "Common_name": "Soaptree Yucca"
+  },
+  {
+    "name": "Zea mays",
+    "extra_info": "Maize",
+    "AccSpeciesID": 57448,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C4",
+    "Common_name": "corn"
+  },
+  {
+    "name": "Zinnia acerosa",
+    "AccSpeciesID": 57512,
+    "matched_using": "exact",
+    "Photosynthetic_Type": "C3"
+  }
+]

@@ -1,0 +1,18 @@
+#
+# Transition date estimate for czdryredlake
+#
+# Site: czdryredlake
+# Veg Type: NV
+# ROI ID Number: 1000
+# Aggregation period: 3day
+# Year min: 2023
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:09:33
+# Spline RMSE gcc_mean: 0.00089
+# Spline RMSE gcc_50: 0.00102
+# Spline RMSE gcc_75: 0.00075
+# Spline RMSE gcc_90: 0.0018
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+czdryredlake,NV,1000,falling,gcc_90,2023-10-24,2023-09-21,2023-09-02,2023-10-31,2023-10-23,2023-09-03,2023-10-19,2023-09-12,2023-08-28,0.31661,0.31865,0.32194,0.31549,0.32839

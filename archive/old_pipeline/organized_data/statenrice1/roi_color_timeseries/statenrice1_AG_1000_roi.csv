@@ -1,0 +1,17 @@
+#
+# ROI List for statenrice1
+#
+# Site: statenrice1
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: zakv
+# Creation Date: 2022-02-26
+# Creation Time: 17:24:46
+# Update Date: 2022-02-26
+# Update Time: 17:24:47
+# Description: Foreground vegetation
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-08-03,12:56:33,2021-08-11,11:30:06,statenrice1_AG_1000_01.tif,statenrice1_2021_08_11_113006.jpg
+2021-08-13,11:30:06,9999-12-31,00:00:00,statenrice1_AG_1000_02.tif,statenrice1_2022_02_25_113006.jpg
+

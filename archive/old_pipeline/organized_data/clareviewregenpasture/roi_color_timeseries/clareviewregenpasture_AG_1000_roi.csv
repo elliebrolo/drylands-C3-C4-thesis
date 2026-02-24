@@ -1,0 +1,16 @@
+#
+# ROI List for clareviewregenpasture
+#
+# Site: clareviewregenpasture
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2023-07-27
+# Creation Time: 21:54:10
+# Update Date: 2023-07-27
+# Update Time: 21:54:10
+# Description: Field view pasture
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-12-06,00:00:00,9999-12-31,00:00:00,clareviewregenpasture_AG_1000_01.tif,clareviewregenpasture_2022_12_06_115005.jpg
+

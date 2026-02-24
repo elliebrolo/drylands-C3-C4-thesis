@@ -1,0 +1,25 @@
+#
+# Transition date estimate for clareviewregenpasture
+#
+# Site: clareviewregenpasture
+# Veg Type: AG
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2023
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:08:25
+# Spline RMSE gcc_mean: 0.00731
+# Spline RMSE gcc_50: 0.00698
+# Spline RMSE gcc_75: 0.00687
+# Spline RMSE gcc_90: 0.00721
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+clareviewregenpasture,AG,1000,rising,gcc_90,2023-05-16,2023-05-17,2023-05-19,2023-05-15,2023-05-16,2023-05-18,2023-05-18,2023-05-18,2023-05-20,0.42289,0.43611,0.45077,0.4298,0.46172
+clareviewregenpasture,AG,1000,rising,gcc_75,2023-05-16,2023-05-17,2023-05-19,2023-05-15,2023-05-16,2023-05-18,2023-05-18,2023-05-18,2023-05-20,0.41833,0.43205,0.44762,0.42661,0.45976
+clareviewregenpasture,AG,1000,rising,gcc_50,2023-05-16,2023-05-17,2023-05-19,2023-05-15,2023-05-16,2023-05-18,2023-05-18,2023-05-18,2023-05-20,0.41337,0.42768,0.44385,0.42084,0.45701
+clareviewregenpasture,AG,1000,rising,gcc_mean,2023-06-16,2023-06-18,2023-06-21,2023-06-15,2023-06-17,2023-06-20,2023-06-19,2023-06-20,2023-06-23,0.41388,0.42227,0.43227,0.41358,0.45052
+clareviewregenpasture,AG,1000,falling,gcc_90,2023-07-03,2023-07-02,2023-06-28,2023-07-04,2023-07-03,2023-06-29,2023-07-02,2023-06-29,2023-06-27,0.42751,0.43125,0.44379,0.42517,0.4592
+clareviewregenpasture,AG,1000,falling,gcc_75,2023-06-09,2023-06-08,2023-06-05,2023-06-10,2023-06-09,2023-06-06,2023-06-07,2023-06-06,2023-06-04,0.42235,0.42557,0.43996,0.42032,0.45202
+clareviewregenpasture,AG,1000,falling,gcc_50,2023-05-12,2023-05-11,2023-05-09,2023-05-13,2023-05-12,2023-05-10,2023-05-10,2023-05-10,2023-05-08,0.40833,0.41936,0.44583,0.41385,0.46316
+clareviewregenpasture,AG,1000,falling,gcc_mean,2023-06-09,2023-06-08,2023-06-05,2023-06-10,2023-06-09,2023-06-06,2023-06-07,2023-06-06,2023-06-04,0.40869,0.41244,0.43092,0.40869,0.44624

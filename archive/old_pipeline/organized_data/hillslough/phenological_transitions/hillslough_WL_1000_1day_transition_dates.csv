@@ -1,0 +1,23 @@
+#
+# Transition date estimate for hillslough
+#
+# Site: hillslough
+# Veg Type: WL
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2021
+# Year max: 2022
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:20:51
+# Spline RMSE gcc_mean: 0.00134
+# Spline RMSE gcc_50: 0.00156
+# Spline RMSE gcc_75: 0.00168
+# Spline RMSE gcc_90: 0.00183
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+hillslough,WL,1000,rising,gcc_50,2021-03-20,2021-03-23,2021-04-26,2021-03-18,2021-03-22,2021-04-19,2021-03-23,2021-03-26,2021-04-27,0.33604,0.33804,0.34202,0.33513,0.34814
+hillslough,WL,1000,rising,gcc_mean,2021-03-19,2021-03-23,2021-04-27,2021-03-17,2021-03-21,2021-04-24,2021-03-22,2021-03-26,2021-04-28,0.3363,0.33839,0.34227,0.33557,0.34773
+hillslough,WL,1000,falling,gcc_90,2022-09-11,2022-08-17,2022-07-14,2022-09-12,2022-08-18,2022-07-15,2022-09-10,2022-08-12,2022-05-18,0.3381,0.33957,0.34264,0.33712,0.34812
+hillslough,WL,1000,falling,gcc_75,2022-10-01,2022-09-26,2022-09-23,2022-10-02,2022-09-27,2022-09-24,2022-09-30,2022-07-18,2021-10-03,0.33593,0.33746,0.34117,0.33503,0.34712
+hillslough,WL,1000,falling,gcc_50,2022-10-02,2022-09-30,2022-09-28,2022-10-03,2022-10-01,2022-09-29,2022-10-01,2022-09-28,2022-05-17,0.33335,0.33502,0.33927,0.33292,0.34246
+hillslough,WL,1000,falling,gcc_mean,2022-12-01,2022-09-30,2022-09-28,2022-12-02,2022-10-01,2022-09-29,2022-11-30,2022-09-28,2022-05-18,0.3338,0.33517,0.33867,0.33293,0.34199

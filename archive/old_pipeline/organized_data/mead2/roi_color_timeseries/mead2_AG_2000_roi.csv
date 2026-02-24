@@ -1,0 +1,16 @@
+#
+# ROI List for mead2
+#
+# Site: mead2
+# Veg Type: AG
+# ROI ID Number: 2000
+# Owner: koi_begoi
+# Creation Date: 2024-01-19
+# Creation Time: 10:47:40
+# Update Date: 2024-01-19
+# Update Time: 10:47:40
+# Description: Field between calibration sticks
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-04-11,00:00:00,9999-12-31,00:00:00,mead2_AG_2000_01.tif,mead2_2023_07_17_120606.jpg
+

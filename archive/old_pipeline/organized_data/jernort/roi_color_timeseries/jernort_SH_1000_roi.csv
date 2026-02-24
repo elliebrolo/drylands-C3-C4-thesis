@@ -1,0 +1,19 @@
+#
+# ROI List for jernort
+#
+# Site: jernort
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2020-02-13
+# Creation Time: 16:22:48
+# Update Date: 2020-02-13
+# Update Time: 16:22:48
+# Description: SH vegtype with bareground. ROI focusedon veg.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2014-11-21,12:00:06,2016-10-28,12:00:05,jernort_SH_1000_01.tif,jernort_2016_02_06_120007.jpg
+2016-10-29,12:00:07,2018-05-24,12:00:06,jernort_SH_1000_02.tif,jernort_2018_04_14_120005.jpg
+2018-05-24,12:00:07,2019-08-01,23:59:59,jernort_SH_1000_03.tif,jernort_2018_05_24_120006.jpg
+
+

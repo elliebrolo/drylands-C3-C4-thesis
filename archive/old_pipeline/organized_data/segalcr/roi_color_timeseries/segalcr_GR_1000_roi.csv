@@ -1,0 +1,16 @@
+#
+# ROI List for segalcr
+#
+# Site: segalcr
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-10-28
+# Creation Time: 15:50:26
+# Update Date: 2019-10-28
+# Update Time: 15:50:26
+# Description: foreground grass
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-01-04,15:17:06,9999-12-31,00:00:00,segalcr_GR_1000_01.tif,segalcr_2019_01_04_151706.jpg
+

@@ -1,0 +1,17 @@
+#
+# ROI List for uiefprairie2
+#
+# Site: uiefprairie2
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2019-10-28
+# Creation Time: 16:25:04
+# Update Date: 2020-03-12
+# Update Time: 14:18:56
+# Description: AG in foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-08-30,12:00:06,2019-02-19,11:00:06,uiefprairie2_AG_1000_01.tif,uiefprairie2_2019_02_19_110006.jpg
+2019-04-02,15:00:06,9999-12-31,00:00:00,uiefprairie2_AG_1000_02.tif,uiefprairie2_2019_04_02_150006.jpg
+

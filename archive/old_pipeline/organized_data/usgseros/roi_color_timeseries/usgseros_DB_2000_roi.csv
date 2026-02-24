@@ -1,0 +1,20 @@
+#
+# ROI List for usgseros
+#
+# Site: usgseros
+# Veg Type: DB
+# ROI ID Number: 2000
+# Owner: amyoung
+# Creation Date: 2014-09-22
+# Creation Time: 14:04:22
+# Update Date: 2024-02-18
+# Update Time: 00:24:31
+# Description: trees near horizon
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-08-23,00:00:00,2018-08-29,10:33:05,usgseros_DB_2000_01.tif,usgseros_2018_08_29_103305.jpg
+2018-08-30,13:33:05,2018-10-15,12:03:05,usgseros_DB_2000_02.tif,usgseros_2018_10_15_120305.jpg
+2018-10-16,12:03:05,2023-11-10,23:59:59,usgseros_DB_2000_03.tif,usgseros_2019_06_28_120305.jpg
+2023-11-11,00:00:00,2023-11-27,15:33:13,usgseros_DB_2000_04.tif,usgseros_2023_11_11_120314.jpg
+2023-11-27,15:33:14,9999-12-31,00:00:00,usgseros_DB_2000_05.tif,usgseros_2023_11_28_120315.jpg
+

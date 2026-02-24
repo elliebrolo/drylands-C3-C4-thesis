@@ -1,0 +1,23 @@
+#
+# Transition date estimate for luckyhills
+#
+# Site: luckyhills
+# Veg Type: SH
+# ROI ID Number: 3000
+# Aggregation period: 1day
+# Year min: 2018
+# Year max: 2019
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:33:40
+# Spline RMSE gcc_mean: 0.00104
+# Spline RMSE gcc_50: 0.00121
+# Spline RMSE gcc_75: 0.00118
+# Spline RMSE gcc_90: 0.00141
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+luckyhills,SH,3000,rising,gcc_90,2018-07-12,2018-07-14,2018-07-17,2018-07-11,2018-07-13,2018-07-16,2018-07-14,2018-07-15,2018-07-18,0.33259,0.33532,0.34142,0.33169,0.34941
+luckyhills,SH,3000,rising,gcc_75,2018-07-11,2018-07-13,2018-07-16,2018-07-10,2018-07-12,2018-07-15,2018-07-13,2018-07-15,2018-07-17,0.33068,0.33256,0.33713,0.32968,0.34444
+luckyhills,SH,3000,rising,gcc_50,2018-07-09,2018-07-12,2018-07-16,2018-07-07,2018-07-11,2018-07-14,2018-07-11,2018-07-14,2018-07-17,0.32851,0.33082,0.3353,0.32755,0.3419
+luckyhills,SH,3000,rising,gcc_mean,2018-07-10,2018-07-12,2018-07-16,2018-07-09,2018-07-11,2018-07-14,2018-07-12,2018-07-14,2018-07-17,0.32925,0.33079,0.33588,0.32833,0.34201
+luckyhills,SH,3000,falling,gcc_50,2019-05-29,2019-05-23,2019-04-28,2019-05-30,2019-05-24,2019-04-29,2019-05-23,2019-05-20,2018-11-07,0.33336,0.33452,0.33676,0.33253,0.34099
+luckyhills,SH,3000,falling,gcc_mean,2019-06-08,2019-05-27,2019-05-17,2019-06-09,2019-05-28,2019-05-18,2019-05-31,2019-05-22,2019-04-28,0.33382,0.33499,0.33724,0.33305,0.34128

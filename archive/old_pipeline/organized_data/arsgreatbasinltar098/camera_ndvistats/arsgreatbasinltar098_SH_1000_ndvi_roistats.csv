@@ -1,0 +1,18 @@
+#
+# NDVI statistics timeseries for arsgreatbasinltar098
+#
+# Site: arsgreatbasinltar098
+# Veg Type: SH
+# ROI ID Number: 1000
+# Lat: 43.1675
+# Lon: -116.7132
+# Elev: 1426
+# UTC Offset: -7
+# Resize Flag: False
+# Version: 1
+# Creation Date: 2024-03-23
+# Creation Time: 10:00:50
+# Update Date: 2024-03-23
+# Update Time: 10:00:50
+#
+date,local_std_time,doy,filename_rgb,filename_ir,solar_elev,exposure_rgb,exposure_ir,mask_index,r_mean,g_mean,b_mean,ir_mean,ir_std,ir_5_qtl,ir_10_qtl,ir_25_qtl,ir_50_qtl,ir_75_qtl,ir_90_qtl,ir_95_qtl,gcc,Y,Z_prime,R_prime,Y_prime,X_prime,NDVI_c

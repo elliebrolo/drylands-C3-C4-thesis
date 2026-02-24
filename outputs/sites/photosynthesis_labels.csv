@@ -1,0 +1,100 @@
+sitename,lat,lon,koeppen_geiger,photo_pathway,dominant_species,primary_veg_type,meta_json
+NEON.D06.KONZ.DP1.00033,39.091585,-96.561695,Cfa,C4,"Andropogon gerardii, Panicum virgatum, Schizachyrium scoparium, Sorghastrum nutans",GR,data/NEON.D06.KONZ.DP1.00033_meta.json
+NEON.D09.DCFS.DP1.00033,47.161647,-99.106556,Dfb,C3,"Crataegus chrysocarpa, Elaeagnus commutata, Poa pratensis",GR,data/NEON.D09.DCFS.DP1.00033_meta.json
+NEON.D09.NOGP.DP1.00033,46.76972,-100.91535,Dfb,C3,"Bromus inermis, Poa pratensis, Symphoricarpos occidentalis",GR,data/NEON.D09.NOGP.DP1.00033_meta.json
+NEON.D09.WOOD.DP1.00033,47.1282,-99.241334,Dfb,C3,"Artemisia absinthium, Bromus inermis, Poa pratensis",GR,data/NEON.D09.WOOD.DP1.00033_meta.json
+NEON.D10.CPER.DP1.00033,40.81553,-104.7456,BSk,Mixed,"Bouteloua gracilis, hesperostipa sp, Thelesperma filifolium",GR,data/NEON.D10.CPER.DP1.00033_meta.json
+NEON.D11.CLBJ.DP1.00033,33.40123,-97.57,Cfa,Mixed,"Quercus marilandica, Schizachyrium scoparium",DB,data/NEON.D11.CLBJ.DP1.00033_meta.json
+NEON.D11.OAES.DP1.00033,35.41059,-99.05879,Cfa,Mixed,"Aristida purpurea, Bouteloua gracilis, Calylophus hartwegii",GR,data/NEON.D11.OAES.DP1.00033_meta.json
+NEON.D13.MOAB.DP1.00033,38.24833,-109.38827,BSk,Mixed,"Bouteloua gracilis, Ephedra viridis, Krascheninnikovia lanata",GR,data/NEON.D13.MOAB.DP1.00033_meta.json
+NEON.D13.NIWO.DP1.00033,40.05425,-105.58237,Dfc,C3,"Carex rupestris var. drummondiana, Geum rossii var. turbinatum, Minuartia obtusiloba",TN,data/NEON.D13.NIWO.DP1.00033_meta.json
+NEON.D14.JORN.DP1.00033,32.587527,-106.838213,BWk,Mixed,"Bouteloua eriopoda, Prosopis glandulosa, Sporobolus flexuosus, Sporobolus sp, Yucca elata",GR,data/NEON.D14.JORN.DP1.00033_meta.json
+NEON.D14.SRER.DP1.00033,31.91068,-110.83549,BSk,C3,"Larrea tridentata, Prosopis velutina, Zinnia acerosa",SH,data/NEON.D14.SRER.DP1.00033_meta.json
+NEON.D15.ONAQ.DP1.00033,40.177599,-112.452452,Cfa,C3,"Artemisia tridentata subsp. tridentata, Bromus tectorum, Ceratocephala testiculata",SH,data/NEON.D15.ONAQ.DP1.00033_meta.json
+NEON.D17.SJER.DP1.00033,37.10878,-119.73228,Csa,C3,Quercus douglasii,EN,data/NEON.D17.SJER.DP1.00033_meta.json
+NEON.D17.SOAP.DP1.00033,37.03337,-119.26219,Csb,C3,"Arctostaphylos viscida subsp. mariposa, Calocedrus decurrens, Quercus kelloggii",EN,data/NEON.D17.SOAP.DP1.00033_meta.json
+NEON.D17.TEAK.DP1.00033,37.00583,-119.00602,Csb,C3,"Abies concolor, Abies magnifica, Primula jeffreyi",EN,data/NEON.D17.TEAK.DP1.00033_meta.json
+arsbrooks10,41.9749,-93.6905,Dfa,Mixed,"Glycine max, Zea mays",AG,data/arsbrooks10_meta.json
+arscolesnorth,42.4884,-93.5225,Dfa,Mixed,"Glycine max, Zea mays",AG,data/arscolesnorth_meta.json
+arsgreatbasinltar098,43.1675,-116.7132,BSk,C3,"Artemisia arbuscula, Artemisia tridentata subsp. vaseyana, Artemisia tridentata subsp. wyomingensis, Symphoricarpos oreophilus var. utahensis",SH,data/arsgreatbasinltar098_meta.json
+arsmnswanlake1,45.684508,-95.799703,Dfb,Mixed,"Glycine max, Zea mays",AG,data/arsmnswanlake1_meta.json
+arsmorris1,45.6167,-96.1269,Dfb,Mixed,"Glycine max, Triticum, Zea mays",AG,data/arsmorris1_meta.json
+ashbottoms,38.8668,-96.9028,Cfa,C3,Glycine max,AG,data/ashbottoms_meta.json
+bezamahafaly,-23.6558,44.6289,Aw,C3,"Acacia rovumae, Alluaudia procera, Commiphora sp, Euphorbia sp, Salvadora augustifolia, Tamarindus indica",DB,data/bezamahafaly_meta.json
+blueoakheadquarters,37.3827,-121.7393,Csb,C3,"Avena sp, elymus sp, Quercus lobata",GR,data/blueoakheadquarters_meta.json
+borgocioffinorth,40.5237,14.9574,Csa,Mixed,"Lolium perenne, Medicago sativa, Sorghum bicolor, Zea mays",AG,data/borgocioffinorth_meta.json
+bouldinalfalfa,38.0985,-121.4993,Csa,Mixed,"Medicago sativa, Zea mays",AG,data/bouldinalfalfa_meta.json
+bozeman,45.783056,-110.777778,Dfb,C3,Festuca idahoensis,GR,data/bozeman_meta.json
+burnssagebrush,43.4712,-119.6909,BSk,C3,"Artemisia tridentata subsp. wyomingensis, Festuca idahoensis, Poa secunda, pseudoroegneria sp",SH,data/burnssagebrush_meta.json
+butte,45.95304,-112.47964,BSk,C3,"Achillea millefolium, Agropyron cristatum, Alnus incana, Carex sp, Centaurea maculosa, Cirsium arvense, Ericameria nauseosa, Geum triflorum, Linaria vulgaris, Lupinus sp, Penstemon sp, Phalaris arundinacea, Poa pratensis, Populus tremuloides, Salix sp, Senecio sp",GR,data/butte_meta.json
+butterice,39.5793,-121.858,Csa,C3,Oryza sativa,AG,data/butterice_meta.json
+cafboydnorthltar01,46.755104,-117.126052,Csb,C3,"Brassica napus, Cicer arietinum, Pisum sativum, Triticum aestivum",AG,data/cafboydnorthltar01_meta.json
+canadaOA,53.62889,-106.19779,Dfc,C3,Populus tremuloides,DB,data/canadaOA_meta.json
+canadaOBS,53.98717,-105.11779,Dfc,C3,"Larix laricina, Picea mariana",EN,data/canadaOBS_meta.json
+canadaojp,53.9163,-104.692,Dfc,C3,Pinus banksiana,EN,data/canadaojp_meta.json
+cedarmesa,37.5241,-109.7471,BSk,C3,Juniperus osteosperma,EN,data/cedarmesa_meta.json
+coaloilpoint,34.413695,-119.880226,Csb,C3,"Avena fatua, Bromus hordeaceus, Lolium multiflorum, Plantago lanceolata, Sisyrinchium bellum",GR,data/coaloilpoint_meta.json
+cperheavy,40.8153,-104.7386,BSk,C4,Bouteloua gracilis,GR,data/cperheavy_meta.json
+dangermondbunkerhill,34.5036,-120.46075,Csb,C3,"Artemisia californica, Quercus agrifolia",GR,data/dangermondbunkerhill_meta.json
+donanafuenteduque,37.0226843333,-6.437065,Csa,C3,"Bolboschoenus maritimus, Populus alba",WL,data/donanafuenteduque_meta.json
+esalb,38.701839,-6.785881,Csa,C3,"Ornithopus compressus, Quercus Ilex, Trifolium subterraneum, Vulpia bromoides, Vulpia geniculata",GR,data/esalb_meta.json
+eucflux,-22.967875,-48.728009,Cfa,C3,Eucalyptus urophylla,EB,data/eucflux_meta.json
+flagstaffchimneysprings,35.257296,-111.678542,BSk,C3,Pinus ponderosa,EN,data/flagstaffchimneysprings_meta.json
+forthgr,35.3045,25.0743,Csa,C3,Olea europaea,AG,data/forthgr_meta.json
+freemangrass,29.93,-98.01,Cfa,C3,"Bothriochloa ischaemum, Bouteloua rigidiseta, Croton monanthogynus, Gutierrezia texana, Juniperus ashei, Nassella leucotricha, Prosopis glandulosa, Quercus virginiana",GR,data/freemangrass_meta.json
+glennrice,39.5944,-122.0253,Csa,C3,Oryza sativa,AG,data/glennrice_meta.json
+grca1pj,36.0241,-112.2211,BSk,C3,"Bouteloua gracilis, Juniperus osteosperma, Pinus edulis, Purshia stansburiana",EN,data/grca1pj_meta.json
+hartprairie,35.3252,-111.7056,Csb,C3,"Pinus ponderosa, Populus tremuloides",EN,data/hartprairie_meta.json
+hwmo2,19.9766,-155.8298,Cfb,Mixed,"Cenchrus ciliaris, Prosopis pallida",GR,data/hwmo2_meta.json
+institutekarnobat,42.6558,26.9837,Cfb,C3,Triticum aestivum,AG,data/institutekarnobat_meta.json
+jerbajada,32.57992,-106.633793,BWk,C3,Larrea tridentata,SH,data/jerbajada_meta.json
+jernovel2,32.6465,-106.8333,BWk,Mixed,"Muhlenbergia porteri, Prosopis glandulosa",SH,data/jernovel2_meta.json
+jernwern,32.6271,-106.7387,BWk,C4,"Bouteloua eriopoda, Hilaria mutica, Prosopis glandulosa, Scleropogon brevifolius, Sporobolus sp",SH,data/jernwern_meta.json
+junipersavannah,34.4254,-105.8615,BSk,C3,Juniperus monosperma,EN,data/junipersavannah_meta.json
+kendall,31.73652,-109.94185,BSk,C4,Eragrostis lehmanniana,GR,data/kendall_meta.json
+lethbridge,49.70919,-112.94025,Dfb,C3,"Agropyron dasystachyum, Artemisia frigida, Carex filifolia, Koeleria macrantha, pascopyrum sp, Stipa comata, Stipa viridula, Vicia americana",GR,data/lethbridge_meta.json
+luckyhills,31.743896,-110.052023,BSk,C3,"acacia constricta var. paucispina, Flourensia cernua, Larrea tridentata, Parthenium incanum",SH,data/luckyhills_meta.json
+mandanh5,46.775423,-100.95109,Dfb,C3,"Helianthus annuus, Triticum aestivum",AG,data/mandanh5_meta.json
+marena,36.06434,-97.21271,Cfa,C4,"Bothriochloa saccharoides, Cynodon dactylon, Desmodium sessilifolium, Schizachyrium scoparium",GR,data/marena_meta.json
+monteblanco,37.0224,-6.5549,Csa,C3,Halimium halimifolium,SH,data/monteblanco_meta.json
+nationalelkrefuge,43.488931,-110.737824,Dfc,C3,Poa pratensis,GR,data/nationalelkrefuge_meta.json
+nevcanspg1a,38.9253,-114.4082,BSk,C3,Artemisia tridentata,SH,data/nevcanspg1a_meta.json
+nevcanspg2a,38.8921,-114.3521,BSk,C3,Pinus monophylla,EN,data/nevcanspg2a_meta.json
+ninemileprairie,40.86801886,-96.822080664,Dfa,C4,Native tallgrass prairie,GR,data/ninemileprairie_meta.json
+niwot2,40.03286358,-105.54697017,Dfc,C3,"Abies lasiocarpa, Picea engelmannii, Pinus contorta",EN,data/niwot2_meta.json
+oakville,47.899334,-97.316139,Dfb,C4,"Andropogon gerardii, Distichlis spicata, Muhlenbergia richardsonis",GR,data/oakville_meta.json
+portal,31.9385,-109.0823,BSk,Mixed,"acacia constricta var. paucispina, Aristida adscensionis",SH,data/portal_meta.json
+quickbird,41.928871,-109.30387,BSk,C3,Artemisia tridentata,SH,data/quickbird_meta.json
+rosemountc6,44.7288,-93.0888,Dfa,Mixed,"Glycine max, Trifolium ambiguum, Zea mays",AG,data/rosemountc6_meta.json
+rosemountnprs,44.6781,-93.0723,Dfa,Mixed,"Andropogon gerardii, Elymus canadensis, Glycine max, Sorghastrum nutans, Trifolium ambiguum, Zea mays",AG,data/rosemountnprs_meta.json
+sedgwick1,34.6969,-120.0484,Csb,C3,"Bromus diandrus, Bromus hordeaceus, Erodium cicutarium, Quercus lobata",EB,data/sedgwick1_meta.json
+segaarboretum2,35.16209,-111.73151,Csb,C3,"Elymus elymoides, Festuca arizonica, Muhlenbergia montana, Pinus ponderosa",GR,data/segaarboretum2_meta.json
+segabearsprings,36.3629,-112.1722,BSk,C3,mixed conifer,EN,data/segabearsprings_meta.json
+segablackpoint,35.6814,-111.4754,BSk,C4,Bouteloua gracilis,GR,data/segablackpoint_meta.json
+segabluechute1,35.58759,-111.97115,Csb,Mixed,"Achnatherum hymenoides, Bouteloua gracilis, Gutierrezia sarothrae, Hilaria jamesii, Juniperus osteosperma",GR,data/segabluechute1_meta.json
+segabradshaw,34.9109,-111.9285,Csa,C3,Juniperus monosperma,EN,data/segabradshaw_meta.json
+segalcr,35.7231,-111.321,BSk,C3,"Alhagi sp, Allenrolfea occidentalis, Bouteloua gracilis, Isocoma drummondii, kochia sp, Populus fremontii, Tamarix sp, xanthium sp",DB,data/segalcr_meta.json
+segasoapcreek,36.751,-111.716,BSk,Mixed,"Bouteloua sp, Bromus rubens, Opuntia sp",GR,data/segasoapcreek_meta.json
+segawhitepockets,36.6081,-112.4082,BSk,C3,Pinus edulis,EN,data/segawhitepockets_meta.json
+sevilletagrass,34.360444,-106.700186,BSk,Mixed,"Bouteloua eriopoda, Bouteloua gracilis, Larrea tridentata",GR,data/sevilletagrass_meta.json
+sevilletashrub,34.334956,-106.744469,BSk,C3,Larrea tridentata,SH,data/sevilletashrub_meta.json
+sevmveblack13redinc,34.335483,-106.727247,BSk,C4,Bouteloua eriopoda,GR,data/sevmveblack13redinc_meta.json
+sevmveblue10ambinc,34.334089,-106.631021,BSk,C4,Bouteloua gracilis,GR,data/sevmveblue10ambinc_meta.json
+sevmvecreo12redinc,34.338389,-106.738946,BSk,C3,Larrea tridentata,SH,data/sevmvecreo12redinc_meta.json
+sevpjrm12,34.386228,-106.527968,BSk,Mixed,"Juniperus monosperma, Pinus Edulis, Sporobolus sp",EN,data/sevpjrm12_meta.json
+shangqiu,34.5155,115.595,Cwa,Mixed,"Triticum aestivum, Zea mays",AG,data/shangqiu_meta.json
+si97kras1,45.5432,13.9162,Cfb,C3,Quercus pubescens,DB,data/si97kras1_meta.json
+siwetland,38.0369,-121.7546,Csa,C3,Typha sp,WL,data/siwetland_meta.json
+slovenia1karstgrassland,45.5508,13.9187,Cfb,C3,"Bromopsis erecta, Carex humilis, Euphorbia nicaeensis, Galium album, Pinus nigra, Teucrium montanum",GR,data/slovenia1karstgrassland_meta.json
+slovenia2karstsecforest,45.5432,13.9162,Cfb,C3,"brachypodium sp, Bromopsis erecta, Cotinus coggygria, Fraxinus ornus, Ostrya carpinifolia, Quercus pubescens",DB,data/slovenia2karstsecforest_meta.json
+southerngreatplains,36.6058,-97.4888,Cfa,C3,Triticum aestivum,AG,data/southerngreatplains_meta.json
+srg,31.7894,-110.8276,BSk,Mixed,"Eragrostis lehmanniana, Prosopis velutina",GR,data/srg_meta.json
+srm,31.8214,-110.8661,BSk,Mixed,"Aristida sp, Eragrostis sp, Prosopis velutina",SH,data/srm_meta.json
+stanislausforage,37.6994,-121.1367,Csa,Mixed,"Triticum aestivum, Zea mays",N.L.,data/stanislausforage_meta.json
+tonzi,38.43091667,-120.9658861,Csa,C3,"Brachypodium distachyon, Dichelostemma volubile, Erodium botrys, Hypochaeris glabra, Quercus douglasii, Trifolium dubium, Trifolium hirtum",DB,data/tonzi_meta.json
+twitchellalfalfa,38.11542167,-121.64666623,Csa,C3,Medicago sativa,AG,data/twitchellalfalfa_meta.json
+usgseros,43.7343,-96.6234,Dfa,Mixed,"Andropogon gerardii, Bouteloua curtipendula, Melilotus sp, Poa pratensis",GR,data/usgseros_meta.json
+usmpj,34.43845,-106.2543606,BSk,C3,"Juniperus monosperma, Pinus edulis",SH,data/usmpj_meta.json
+utepgreenroof,31.7686,-106.5039,BWk,C3,"Berlandiera lyrata, Gaillardia pulchella, Thymophylla pentachaeta",GR,data/utepgreenroof_meta.json
+vaira,38.41328056,-120.9506361,Csa,C3,"Brachypodium distachyon, Dichelostemma volubile, Erodium botrys, Hypochaeris glabra, Trifolium dubium, Trifolium hirtum",GR,data/vaira_meta.json
+westpond,38.086897,-121.653614,Csa,C3,"Schoenoplectus acutus, Typha latifolia, Typha sp",WL,data/westpond_meta.json

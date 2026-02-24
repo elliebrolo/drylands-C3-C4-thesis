@@ -1,0 +1,16 @@
+#
+# ROI List for NEON.D13.MOAB.DP1.00042
+#
+# Site: NEON.D13.MOAB.DP1.00042
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-10-28
+# Creation Time: 15:00:55
+# Update Date: 2019-10-28
+# Update Time: 15:00:55
+# Description: foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2017-02-24,12:00:06,9999-12-31,00:00:00,NEON.D13.MOAB.DP1.00042_GR_1000_01.tif,NEON.D13.MOAB.DP1.00042_2018_08_09_120006.jpg
+

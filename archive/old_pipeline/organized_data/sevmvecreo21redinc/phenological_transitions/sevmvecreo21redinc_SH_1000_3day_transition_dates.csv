@@ -1,0 +1,25 @@
+#
+# Transition date estimate for sevmvecreo21redinc
+#
+# Site: sevmvecreo21redinc
+# Veg Type: SH
+# ROI ID Number: 1000
+# Aggregation period: 3day
+# Year min: 2023
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:09:27
+# Spline RMSE gcc_mean: 0.00054
+# Spline RMSE gcc_50: 0.00083
+# Spline RMSE gcc_75: 0.00084
+# Spline RMSE gcc_90: 0.00077
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+sevmvecreo21redinc,SH,1000,rising,gcc_90,2023-08-08,2023-08-10,2023-08-15,2023-08-07,2023-08-09,2023-08-13,2023-08-10,2023-08-12,2023-08-16,0.32982,0.3323,0.34029,0.3287,0.34918
+sevmvecreo21redinc,SH,1000,rising,gcc_75,2023-08-08,2023-08-11,2023-08-15,2023-08-07,2023-08-10,2023-08-13,2023-08-10,2023-08-12,2023-08-16,0.32932,0.33328,0.33962,0.32823,0.34874
+sevmvecreo21redinc,SH,1000,rising,gcc_50,2023-08-08,2023-08-11,2023-08-15,2023-08-07,2023-08-10,2023-08-13,2023-08-10,2023-08-12,2023-08-16,0.32825,0.33219,0.33874,0.32724,0.34811
+sevmvecreo21redinc,SH,1000,rising,gcc_mean,2023-08-09,2023-08-10,2023-08-14,2023-08-08,2023-08-09,2023-08-13,2023-08-10,2023-08-12,2023-08-15,0.32863,0.33028,0.33781,0.32685,0.34826
+sevmvecreo21redinc,SH,1000,falling,gcc_90,2023-11-04,2023-10-23,2023-10-08,2023-11-11,2023-10-25,2023-10-12,2023-10-29,2023-10-19,2023-10-05,0.33294,0.33525,0.33966,0.33134,0.34772
+sevmvecreo21redinc,SH,1000,falling,gcc_75,2023-11-08,2023-10-22,2023-10-10,2023-11-12,2023-10-25,2023-10-13,2023-11-04,2023-10-19,2023-10-07,0.33147,0.33403,0.3386,0.3299,0.347
+sevmvecreo21redinc,SH,1000,falling,gcc_50,2023-10-30,2023-10-19,2023-10-03,2023-11-05,2023-10-22,2023-10-07,2023-10-26,2023-10-15,2023-09-29,0.3305,0.33307,0.33773,0.3287,0.34672
+sevmvecreo21redinc,SH,1000,falling,gcc_mean,2023-10-30,2023-10-19,2023-10-04,2023-11-05,2023-10-22,2023-10-07,2023-10-27,2023-10-16,2023-10-01,0.33111,0.33378,0.33832,0.32941,0.34701

@@ -1,0 +1,16 @@
+#
+# ROI List for sevMRME1S
+#
+# Site: sevMRME1S
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-09-06
+# Creation Time: 11:13:56
+# Update Date: 2024-03-20
+# Update Time: 13:39:41
+# Description: foreground grassland
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-11-15,11:50:07,2019-08-09,00:50:00,sevMRME1S_GR_1000_01.tif,sevMRME1S_2019_01_28_115006.jpg
+

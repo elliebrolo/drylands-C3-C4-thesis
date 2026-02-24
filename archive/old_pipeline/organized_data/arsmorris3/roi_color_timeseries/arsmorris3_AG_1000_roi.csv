@@ -1,0 +1,16 @@
+#
+# ROI List for arsmorris3
+#
+# Site: arsmorris3
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: akpost
+# Creation Date: 2022-02-03
+# Creation Time: 17:18:00
+# Update Date: 2022-02-03
+# Update Time: 17:18:00
+# Description: agricultural field
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2020-04-28,12:00:00,9999-12-31,00:00:00,arsmorris3_AG_1000_01.tif,arsmorris3_2020_07_02_120000.jpg
+

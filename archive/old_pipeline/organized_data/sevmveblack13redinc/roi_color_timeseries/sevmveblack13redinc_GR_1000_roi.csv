@@ -1,0 +1,16 @@
+#
+# ROI List for sevmveblack13redinc
+#
+# Site: sevmveblack13redinc
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: koi_begoi
+# Creation Date: 2023-06-27
+# Creation Time: 13:57:28
+# Update Date: 2023-06-27
+# Update Time: 13:57:28
+# Description: Plot of Grass Vegetation in FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-04-08,10:46:55,9999-12-31,00:00:00,sevmveblack13redinc_GR_1000_01.tif,sevmveblack13redinc_2023_06_23_120043.jpg
+

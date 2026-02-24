@@ -1,0 +1,16 @@
+#
+# ROI List for NEON.D14.JORN.DP1.00042
+#
+# Site: NEON.D14.JORN.DP1.00042
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-10-28
+# Creation Time: 15:27:46
+# Update Date: 2019-10-28
+# Update Time: 15:27:46
+# Description: foreground grass
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2017-02-24,12:00:06,9999-12-31,00:00:00,NEON.D14.JORN.DP1.00042_GR_1000_01.tif,NEON.D14.JORN.DP1.00042_2017_02_24_120006.jpg
+

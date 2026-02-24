@@ -1,0 +1,16 @@
+#
+# ROI List for eastend
+#
+# Site: eastend
+# Veg Type: WL
+# ROI ID Number: 2000
+# Owner: bijan
+# Creation Date: 2018-12-20
+# Creation Time: 08:29:57
+# Update Date: 2024-01-21
+# Update Time: 13:17:00
+# Description: wetland visible in FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-10-04,00:00:00,2018-10-18,11:45:00,eastend_WL_2000_01.tif,eastend_2018_10_04_120000.jpg
+2018-10-18,11:45:00,2020-06-09,23:59:59,eastend_WL_2000_02.tif,eastend_2019_07_06_120000.jpg

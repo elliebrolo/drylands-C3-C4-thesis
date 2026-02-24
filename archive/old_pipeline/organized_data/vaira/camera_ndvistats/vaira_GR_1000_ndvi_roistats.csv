@@ -1,0 +1,18 @@
+#
+# NDVI statistics timeseries for vaira
+#
+# Site: vaira
+# Veg Type: GR
+# ROI ID Number: 1000
+# Lat: 38.41328056
+# Lon: -120.9506361
+# Elev: 129
+# UTC Offset: -8
+# Resize Flag: False
+# Version: 1
+# Creation Date: 2024-03-25
+# Creation Time: 11:23:48
+# Update Date: 2024-03-25
+# Update Time: 11:23:48
+#
+date,local_std_time,doy,filename_rgb,filename_ir,solar_elev,exposure_rgb,exposure_ir,mask_index,r_mean,g_mean,b_mean,ir_mean,ir_std,ir_5_qtl,ir_10_qtl,ir_25_qtl,ir_50_qtl,ir_75_qtl,ir_90_qtl,ir_95_qtl,gcc,Y,Z_prime,R_prime,Y_prime,X_prime,NDVI_c

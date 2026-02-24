@@ -1,0 +1,3 @@
+n_sites_total,n_sites_used_for_duration_stats,mean_record_length_years,median_record_length_years,min_record_length_years,max_record_length_years,q1_years,q3_years,pct_sites_active,earliest_start_date,latest_end_date_or_today_for_ongoing,n_active_with_missing_end_assumed_ongoing,today_used_for_ongoing
+99,99,6.113,6.5,0.665,16.153,3.528,7.951,96.97,2008-04-01,2025-02-03,0,2026-02-05
+# Notes: pct_sites_active is percentage of sites still active as of 2025-02-03.

@@ -1,0 +1,16 @@
+#
+# ROI List for kansas
+#
+# Site: kansas
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2018-07-23
+# Creation Time: 14:50:06
+# Update Date: 2023-09-03
+# Update Time: 13:31:00
+# Description: forground grassland
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2012-12-03,14:14:00,2019-12-31,23:59:59,kansas_GR_1000_01.tif,kansas_2012_12_03_141400.jpg
+

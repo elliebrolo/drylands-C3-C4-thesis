@@ -1,0 +1,4 @@
+photo_pathway,n_sites,mean_months_gt_22c,median_months_gt_22c,min_months_gt_22c,max_months_gt_22c
+C3,64,2.06,2.0,0,9
+C4,10,3.0,3.0,0,5
+Mixed,25,2.96,3.0,1,5

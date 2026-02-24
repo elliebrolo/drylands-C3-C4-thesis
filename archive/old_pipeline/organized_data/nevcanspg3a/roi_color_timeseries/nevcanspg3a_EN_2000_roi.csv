@@ -1,0 +1,16 @@
+#
+# ROI List for nevcanspg3a
+#
+# Site: nevcanspg3a
+# Veg Type: EN
+# ROI ID Number: 2000
+# Owner: koi_begoi
+# Creation Date: 2023-07-19
+# Creation Time: 18:45:44
+# Update Date: 2023-07-19
+# Update Time: 18:45:44
+# Description: EN Veg Type
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-10-06,08:15:00,9999-12-31,00:00:00,nevcanspg3a_EN_2000_01.tif,nevcanspg3a_2022_10_06_121107.jpg
+

@@ -1,0 +1,16 @@
+#
+# ROI List for segalittlemountain
+#
+# Site: segalittlemountain
+# Veg Type: EN
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2018-06-14
+# Creation Time: 15:19:51
+# Update Date: 2018-06-14
+# Update Time: 15:19:51
+# Description: EN veg type. Canopy view
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2016-04-02,12:14:12,9999-12-31,00:00:00,segalittlemountain_EN_1000_01.tif,segalittlemountain_2018_03_06_114257.jpg
+

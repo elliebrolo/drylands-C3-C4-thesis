@@ -1,0 +1,16 @@
+#
+# ROI List for mayberry
+#
+# Site: mayberry
+# Veg Type: WL
+# ROI ID Number: 2000
+# Owner: oscarz
+# Creation Date: 2024-01-12
+# Creation Time: 01:44:42
+# Update Date: 2024-01-12
+# Update Time: 01:44:42
+# Description: wetland plants field view
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-12-01,00:00:00,9999-12-31,00:00:00,mayberry_WL_2000_01.tif,mayberry_2021_12_01_114500.jpg
+

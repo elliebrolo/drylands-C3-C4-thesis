@@ -1,0 +1,21 @@
+#
+# Transition date estimate for cedarmesa
+#
+# Site: cedarmesa
+# Veg Type: EN
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2023
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:07:49
+# Spline RMSE gcc_mean: 0.00233
+# Spline RMSE gcc_50: 0.00254
+# Spline RMSE gcc_75: 0.0014
+# Spline RMSE gcc_90: 0.00199
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+cedarmesa,EN,1000,falling,gcc_90,2023-11-20,2023-11-07,2023-10-11,2023-11-21,2023-11-08,2023-10-13,2023-11-18,2023-11-04,2023-10-09,0.33802,0.34562,0.3596,0.33389,0.38394
+cedarmesa,EN,1000,falling,gcc_75,2023-11-20,2023-11-07,2023-10-10,2023-11-21,2023-11-08,2023-10-12,2023-11-18,2023-11-05,2023-10-09,0.33742,0.3448,0.35791,0.33321,0.38127
+cedarmesa,EN,1000,falling,gcc_50,2023-11-20,2023-11-07,2023-10-08,2023-11-21,2023-11-09,2023-10-11,2023-11-17,2023-11-04,2023-10-06,0.33567,0.34242,0.35419,0.3322,0.37506
+cedarmesa,EN,1000,falling,gcc_mean,2023-11-20,2023-11-08,2023-10-05,2023-11-22,2023-11-10,2023-10-09,2023-11-18,2023-11-05,2023-10-03,0.33568,0.34167,0.3528,0.33197,0.37328

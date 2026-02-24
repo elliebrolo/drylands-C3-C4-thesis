@@ -1,0 +1,19 @@
+#
+# ROI List for ninemileprairie
+#
+# Site: ninemileprairie
+# Veg Type: GR
+# ROI ID Number: 2000
+# Owner: amyoung
+# Creation Date: 2018-08-07
+# Creation Time: 09:39:38
+# Update Date: 2021-02-15
+# Update Time: 14:00:41
+# Description: foreground grass
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2017-05-08,11:50:06,2019-10-20,08:20:05,ninemileprairie_GR_2000_01.tif,ninemileprairie_2017_05_24_122006.jpg
+2019-12-06,11:50:06,2020-06-29,11:50:06,ninemileprairie_GR_2000_02.tif,ninemileprairie_2020_06_29_115006.jpg
+2020-07-25,11:47:06,9999-12-31,00:00:00,ninemileprairie_GR_2000_03.tif,ninemileprairie_2020_07_25_114706.jpg
+
+

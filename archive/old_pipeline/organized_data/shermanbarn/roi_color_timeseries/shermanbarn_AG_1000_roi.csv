@@ -1,0 +1,15 @@
+#
+# ROI List for shermanbarn
+#
+# Site: shermanbarn
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2018-09-13
+# Creation Time: 18:19:24
+# Update Date: 2018-09-13
+# Update Time: 18:19:24
+# Description: Field in foreground.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-07-11,00:00:00,9999-12-31,00:00:00,shermanbarn_AG_1000_01.tif,shermanbarn_2018_07_11_111519.jpg

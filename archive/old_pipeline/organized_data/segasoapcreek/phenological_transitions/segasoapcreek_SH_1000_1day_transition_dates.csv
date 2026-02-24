@@ -1,0 +1,22 @@
+#
+# Transition date estimate for segasoapcreek
+#
+# Site: segasoapcreek
+# Veg Type: SH
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2020
+# Year max: 2022
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:07:12
+# Spline RMSE gcc_mean: 0.00234
+# Spline RMSE gcc_50: 0.00206
+# Spline RMSE gcc_75: 0.00308
+# Spline RMSE gcc_90: 0.00413
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+segasoapcreek,SH,1000,rising,gcc_mean,2021-09-10,2021-09-11,2021-09-14,2021-09-09,2021-09-10,2021-09-13,2021-09-11,2021-09-14,2022-02-07,0.27892,0.2797,0.28184,0.27877,0.28422
+segasoapcreek,SH,1000,falling,gcc_90,2022-02-26,2022-02-23,2022-02-16,2022-02-27,2022-02-24,2022-02-17,2022-02-21,2022-02-18,2021-04-12,0.28492,0.28635,0.28943,0.28418,0.29444
+segasoapcreek,SH,1000,falling,gcc_75,2021-06-18,2021-05-26,2021-05-14,2021-07-02,2021-05-27,2021-05-15,2021-06-14,2021-05-25,2021-04-09,0.28165,0.28362,0.28685,0.28067,0.29255
+segasoapcreek,SH,1000,falling,gcc_50,2021-03-24,2021-03-08,2021-02-07,2021-07-01,2021-03-09,2021-02-08,2021-03-23,2021-03-07,2020-07-10,0.2777,0.27959,0.28293,0.27665,0.28841
+segasoapcreek,SH,1000,falling,gcc_mean,2021-06-16,2021-05-30,2021-04-10,2021-06-18,2021-05-31,2021-04-11,2021-06-14,2021-05-29,2021-02-25,0.27771,0.27956,0.28314,0.27665,0.28948

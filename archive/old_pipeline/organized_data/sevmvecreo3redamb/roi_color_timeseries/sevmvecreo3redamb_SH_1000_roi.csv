@@ -1,0 +1,16 @@
+#
+# ROI List for sevmvecreo3redamb
+#
+# Site: sevmvecreo3redamb
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: koi_begoi
+# Creation Date: 2023-07-07
+# Creation Time: 13:10:00
+# Update Date: 2023-07-07
+# Update Time: 13:10:00
+# Description: Creosote Bush enters lower right FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-06-02,10:01:33,9999-12-31,00:00:00,sevmvecreo3redamb_SH_1000_01.tif,sevmvecreo3redamb_2023_07_01_120133.jpg
+

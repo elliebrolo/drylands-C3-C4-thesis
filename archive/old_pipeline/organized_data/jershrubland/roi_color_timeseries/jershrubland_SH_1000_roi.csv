@@ -1,0 +1,16 @@
+#
+# ROI List for jershrubland
+#
+# Site: jershrubland
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2019-12-16
+# Creation Time: 15:34:25
+# Update Date: 2019-12-16
+# Update Time: 15:34:25
+# Description: SH is the primary veg type in FOV.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-03-02,10:00:36,9999-12-31,00:00:00,jershrubland_SH_1000_01.tif,jershrubland_2019_03_02_100036.jpg
+

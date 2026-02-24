@@ -1,0 +1,15 @@
+#
+# ROI List for admixpasture
+#
+# Site: admixpasture
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2021-03-24
+# Creation Time: 19:21:36
+# Update Date: 2021-03-24
+# Update Time: 19:21:36
+# Description: grass in foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-03-04,16:00:00,9999-12-31,00:00:00,admixpasture_AG_1000_01.tif,admixpasture_2021_03_04_160006.jpg

@@ -1,0 +1,17 @@
+#
+# ROI List for junipersavannah
+#
+# Site: junipersavannah
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2021-01-12
+# Creation Time: 08:30:05
+# Update Date: 2023-02-15
+# Update Time: 14:53:16
+# Description: shrubs in foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2020-12-01,00:00:06,2021-08-01,00:00:00,junipersavannah_SH_1000_01.tif,junipersavannah_2020_12_01_120405.jpg
+2022-03-04,10:17:13,9999-12-31,00:00:00,junipersavannah_SH_1000_02.tif,junipersavannah_2022_04_11_115706.jpg
+

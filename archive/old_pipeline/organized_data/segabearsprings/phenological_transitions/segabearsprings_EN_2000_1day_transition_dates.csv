@@ -1,0 +1,24 @@
+#
+# Transition date estimate for segabearsprings
+#
+# Site: segabearsprings
+# Veg Type: EN
+# ROI ID Number: 2000
+# Aggregation period: 1day
+# Year min: 2019
+# Year max: 2020
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:05:28
+# Spline RMSE gcc_mean: 0.00327
+# Spline RMSE gcc_50: 0.00327
+# Spline RMSE gcc_75: 0.00355
+# Spline RMSE gcc_90: 0.00376
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+segabearsprings,EN,2000,rising,gcc_75,2020-04-20,2020-04-24,2020-05-13,2020-02-12,2020-02-12,2020-05-10,2020-04-29,2020-04-29,2020-05-23,0.36564,0.36987,0.37655,0.36375,0.38907
+segabearsprings,EN,2000,rising,gcc_50,2020-04-20,2020-04-24,2020-05-13,2020-02-12,2020-02-12,2020-05-10,2020-04-29,2020-04-29,2020-05-21,0.3656,0.36956,0.37613,0.36365,0.38787
+segabearsprings,EN,2000,rising,gcc_mean,2020-04-20,2020-04-24,2020-05-13,2020-02-12,2020-02-12,2020-05-10,2020-04-29,2020-04-29,2020-05-21,0.3656,0.36956,0.37613,0.36365,0.38787
+segabearsprings,EN,2000,falling,gcc_90,2019-11-17,2019-10-12,2019-10-01,2019-11-20,2019-10-26,2019-10-05,2019-11-08,2019-10-06,2019-09-29,0.36239,0.3669,0.3747,0.36022,0.38757
+segabearsprings,EN,2000,falling,gcc_75,2019-11-17,2019-10-12,2019-10-01,2019-11-20,2019-10-26,2019-10-05,2019-11-10,2019-10-07,2019-09-29,0.36234,0.36681,0.37458,0.36002,0.38732
+segabearsprings,EN,2000,falling,gcc_50,2019-11-17,2019-10-14,2019-10-02,2019-11-21,2019-10-26,2019-10-05,2019-11-12,2019-10-07,2019-09-30,0.36226,0.36644,0.37342,0.3597,0.3869
+segabearsprings,EN,2000,falling,gcc_mean,2019-11-17,2019-10-14,2019-10-02,2019-11-21,2019-10-26,2019-10-05,2019-11-12,2019-10-07,2019-09-30,0.36226,0.36644,0.37342,0.3597,0.3869

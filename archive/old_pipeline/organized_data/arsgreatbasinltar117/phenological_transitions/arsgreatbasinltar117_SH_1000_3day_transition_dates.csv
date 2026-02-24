@@ -1,0 +1,21 @@
+#
+# Transition date estimate for arsgreatbasinltar117
+#
+# Site: arsgreatbasinltar117
+# Veg Type: SH
+# ROI ID Number: 1000
+# Aggregation period: 3day
+# Year min: 2021
+# Year max: 2022
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 15:58:43
+# Spline RMSE gcc_mean: 0.00096
+# Spline RMSE gcc_50: 0.00093
+# Spline RMSE gcc_75: 0.00084
+# Spline RMSE gcc_90: 0.00094
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+arsgreatbasinltar117,SH,1000,rising,gcc_90,2022-03-10,2022-03-31,2022-04-26,2022-03-03,2022-03-03,2022-04-23,2022-04-02,2022-04-02,2022-04-29,0.33786,0.34068,0.34586,0.336,0.35555
+arsgreatbasinltar117,SH,1000,rising,gcc_75,2021-04-04,2021-04-27,2021-05-11,2021-04-03,2021-04-26,2021-05-10,2021-04-18,2021-05-02,2021-05-12,0.34045,0.34237,0.346,0.3393,0.35198
+arsgreatbasinltar117,SH,1000,rising,gcc_50,2021-04-05,2021-04-27,2021-05-11,2021-04-04,2021-04-26,2021-05-10,2021-04-17,2021-05-03,2021-05-13,0.33944,0.34142,0.34483,0.3383,0.35099
+arsgreatbasinltar117,SH,1000,rising,gcc_mean,2022-04-16,2022-04-20,2022-04-28,2022-03-03,2022-04-18,2022-04-24,2022-04-17,2022-04-24,2022-05-01,0.33828,0.34036,0.34492,0.33675,0.35223

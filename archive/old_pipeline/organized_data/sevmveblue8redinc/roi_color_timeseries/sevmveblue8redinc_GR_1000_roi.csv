@@ -1,0 +1,16 @@
+#
+# ROI List for sevmveblue8redinc
+#
+# Site: sevmveblue8redinc
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2023-04-04
+# Creation Time: 09:51:04
+# Update Date: 2023-04-04
+# Update Time: 09:51:04
+# Description: Drought experiment plot - entire FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-06-02,12:21:25,9999-12-31,00:00:00,sevmveblue8redinc_GR_1000_01.tif,sevmveblue8redinc_2022_08_01_122125.jpg
+

@@ -1,0 +1,16 @@
+#
+# ROI List for sevmveblack26redinc
+#
+# Site: sevmveblack26redinc
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: koi_begoi
+# Creation Date: 2023-06-27
+# Creation Time: 14:28:04
+# Update Date: 2023-06-27
+# Update Time: 14:28:04
+# Description: Sevilleta Plot avoiding Creosote in Right Half of FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-04-07,16:53:19,9999-12-31,00:00:00,sevmveblack26redinc_GR_1000_01.tif,sevmveblack26redinc_2023_06_26_124133.jpg
+

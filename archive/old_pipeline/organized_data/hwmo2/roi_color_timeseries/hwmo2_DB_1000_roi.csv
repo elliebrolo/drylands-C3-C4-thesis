@@ -1,0 +1,16 @@
+#
+# ROI List for hwmo2
+#
+# Site: hwmo2
+# Veg Type: DB
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2019-06-24
+# Creation Time: 15:56:03
+# Update Date: 2023-07-19
+# Update Time: 14:09:14
+# Description: Prosopis pallida
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-06-16,00:00:00,2019-12-13,23:59:59,hwmo2_DB_1000_01.tif,hwmo2_2019_06_16_115705.jpg
+

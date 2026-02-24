@@ -1,0 +1,15 @@
+#
+# ROI List for eastend
+#
+# Site: eastend
+# Veg Type: WL
+# ROI ID Number: 3000
+# Owner: oscarz
+# Creation Date: 2024-01-21
+# Creation Time: 13:15:00
+# Update Date: 2024-01-21
+# Update Time: 13:15:00
+# Description: wetland visible in FOV (new ROI after camera switch)
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2020-07-21,00:00:00,9999-12-31,23:59:59,eastend_WL_3000_01.tif,eastend_2020_07_22_121500.jpg

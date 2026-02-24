@@ -1,0 +1,17 @@
+#
+# ROI List for cedarmesa
+#
+# Site: cedarmesa
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2024-02-06
+# Creation Time: 22:33:56
+# Update Date: 2024-02-09
+# Update Time: 14:48:56
+# Description: Shrubs in foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-05-24,00:00:00,2023-10-24,16:18:04,cedarmesa_SH_1000_01.tif,cedarmesa_2023_05_24_114805.jpg
+2023-10-24,16:18:05,9999-12-31,00:00:00,cedarmesa_SH_1000_02.tif,cedarmesa_2023_10_25_114806.jpg
+

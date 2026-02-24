@@ -1,0 +1,16 @@
+#
+# ROI List for srg
+#
+# Site: srg
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2020-11-30
+# Creation Time: 22:55:00
+# Update Date: 2020-11-30
+# Update Time: 22:55:00
+# Description: GR field with scattered shrubs.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-09-10,12:13:06,9999-12-31,00:00:00,srg_GR_1000_01.tif,srg_2020_06_30_115105.jpg
+

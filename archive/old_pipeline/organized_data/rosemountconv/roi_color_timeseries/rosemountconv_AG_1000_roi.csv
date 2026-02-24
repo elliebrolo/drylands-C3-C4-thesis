@@ -1,0 +1,16 @@
+#
+# ROI List for rosemountconv
+#
+# Site: rosemountconv
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2018-07-13
+# Creation Time: 15:12:01
+# Update Date: 2021-04-12
+# Update Time: 12:23:42
+# Description: AG field avoiding instruments.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2017-05-18,00:00:00,2020-12-22,12:00:00,rosemountconv_AG_1000_01.tif,rosemountconv_2020_12_22_120000.jpg
+

@@ -1,0 +1,16 @@
+#
+# ROI List for stanislausforage
+#
+# Site: stanislausforage
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2023-03-21
+# Creation Time: 13:16:02
+# Update Date: 2023-03-21
+# Update Time: 13:16:02
+# Description: Field view of forage crop
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-03-08,00:00:00,9999-12-31,00:00:00,stanislausforage_AG_1000_01.tif,stanislausforage_2023_03_08_113005.jpg
+

@@ -1,0 +1,18 @@
+#
+# ROI List for ninemileprairie
+#
+# Site: ninemileprairie
+# Veg Type: DB
+# ROI ID Number: 2000
+# Owner: amyoung
+# Creation Date: 2018-05-07
+# Creation Time: 15:59:02
+# Update Date: 2024-02-05
+# Update Time: 23:43:21
+# Description: DB tree behind the prairie
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2017-05-08,11:50:06,2019-10-20,08:20:05,ninemileprairie_DB_2000_01.tif,ninemileprairie_2015_05_24_120008.jpg
+2019-12-06,11:50:06,2020-06-29,11:50:06,ninemileprairie_DB_2000_02.tif,ninemileprairie_2020_06_29_115006.jpg
+2020-07-25,11:50:06,9999-12-31,00:00:00,ninemileprairie_DB_2000_03.tif,ninemileprairie_2020_07_25_114706.jpg
+

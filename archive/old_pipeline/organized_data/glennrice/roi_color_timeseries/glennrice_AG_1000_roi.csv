@@ -1,0 +1,16 @@
+#
+# ROI List for glennrice
+#
+# Site: glennrice
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2020-11-20
+# Creation Time: 18:48:22
+# Update Date: 2020-11-20
+# Update Time: 18:48:22
+# Description: AG in the FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2020-11-11,12:38:58,9999-12-31,00:00:00,glennrice_AG_1000_01.tif,glennrice_2020_11_11_123858.jpg
+

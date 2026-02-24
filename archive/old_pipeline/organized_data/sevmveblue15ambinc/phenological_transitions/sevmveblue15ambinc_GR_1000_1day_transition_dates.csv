@@ -1,0 +1,25 @@
+#
+# Transition date estimate for sevmveblue15ambinc
+#
+# Site: sevmveblue15ambinc
+# Veg Type: GR
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2023
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:08:59
+# Spline RMSE gcc_mean: 0.00074
+# Spline RMSE gcc_50: 7e-04
+# Spline RMSE gcc_75: 0.00088
+# Spline RMSE gcc_90: 0.00129
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+sevmveblue15ambinc,GR,1000,rising,gcc_90,2023-08-17,2023-08-21,2023-08-27,2023-08-14,2023-08-19,2023-08-25,2023-08-19,2023-08-23,2023-08-28,0.3313,0.33307,0.33656,0.33005,0.34275
+sevmveblue15ambinc,GR,1000,rising,gcc_75,2023-08-16,2023-08-20,2023-08-27,2023-08-14,2023-08-19,2023-08-25,2023-08-18,2023-08-22,2023-08-28,0.33069,0.33221,0.33613,0.32951,0.34225
+sevmveblue15ambinc,GR,1000,rising,gcc_50,2023-08-16,2023-08-21,2023-08-27,2023-08-15,2023-08-20,2023-08-26,2023-08-18,2023-08-22,2023-08-28,0.33022,0.33212,0.3354,0.32913,0.34132
+sevmveblue15ambinc,GR,1000,rising,gcc_mean,2023-08-16,2023-08-21,2023-08-27,2023-08-15,2023-08-20,2023-08-26,2023-08-18,2023-08-22,2023-08-28,0.33028,0.33224,0.33554,0.32929,0.34138
+sevmveblue15ambinc,GR,1000,falling,gcc_90,2023-10-26,2023-10-21,2023-10-09,2023-10-29,2023-10-23,2023-10-13,2023-10-23,2023-10-18,2023-10-07,0.3327,0.33429,0.33735,0.33169,0.34263
+sevmveblue15ambinc,GR,1000,falling,gcc_75,2023-10-28,2023-10-23,2023-10-10,2023-10-30,2023-10-24,2023-10-13,2023-10-26,2023-10-20,2023-10-08,0.33175,0.33328,0.33647,0.33069,0.3421
+sevmveblue15ambinc,GR,1000,falling,gcc_50,2023-10-29,2023-10-23,2023-10-09,2023-10-30,2023-10-25,2023-10-12,2023-10-26,2023-10-21,2023-10-08,0.33087,0.33269,0.33569,0.33,0.34108
+sevmveblue15ambinc,GR,1000,falling,gcc_mean,2023-10-28,2023-10-22,2023-10-10,2023-10-30,2023-10-24,2023-10-13,2023-10-26,2023-10-20,2023-10-08,0.33138,0.33302,0.33585,0.33037,0.34112

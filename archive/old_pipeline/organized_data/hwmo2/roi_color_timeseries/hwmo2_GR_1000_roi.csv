@@ -1,0 +1,16 @@
+#
+# ROI List for hwmo2
+#
+# Site: hwmo2
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2019-06-24
+# Creation Time: 15:58:39
+# Update Date: 2023-07-23
+# Update Time: 14:08:16
+# Description: Pennisetum cillare
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-06-16,00:00:00,2019-12-13,23:59:59,hwmo2_GR_1000_01.tif,hwmo2_2019_08_18_115947.jpg
+

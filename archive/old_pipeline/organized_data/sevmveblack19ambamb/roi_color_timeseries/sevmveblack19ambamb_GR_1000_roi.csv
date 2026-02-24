@@ -1,0 +1,16 @@
+#
+# ROI List for sevmveblack19ambamb
+#
+# Site: sevmveblack19ambamb
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: koi_begoi
+# Creation Date: 2023-06-27
+# Creation Time: 14:09:42
+# Update Date: 2023-06-27
+# Update Time: 14:09:42
+# Description: Sevilleta Plot in FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-04-07,17:48:38,9999-12-31,00:00:00,sevmveblack19ambamb_GR_1000_01.tif,sevmveblack19ambamb_2023_06_26_122034.jpg
+

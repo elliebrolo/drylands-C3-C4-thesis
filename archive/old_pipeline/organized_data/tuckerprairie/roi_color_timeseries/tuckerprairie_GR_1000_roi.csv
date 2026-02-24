@@ -1,0 +1,15 @@
+#
+# ROI List for tuckerprairie
+#
+# Site: tuckerprairie
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2019-08-29
+# Creation Time: 19:47:42
+# Update Date: 2019-08-29
+# Update Time: 19:47:42
+# Description: Center of FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-10-02,00:00:00,9999-12-31,00:00:00,tuckerprairie_GR_1000_01.tif,tuckerprairie_2018_10_02_120906.jpg

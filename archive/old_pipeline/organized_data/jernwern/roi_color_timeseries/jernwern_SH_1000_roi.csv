@@ -1,0 +1,18 @@
+#
+# ROI List for jernwern
+#
+# Site: jernwern
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: Alison Post
+# Creation Date: 2021-12-07
+# Creation Time: 13:35:11
+# Update Date: 2021-12-07
+# Update Time: 13:35:11
+# Description: New  ROI to replace SH1000.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2017-11-07,00:00:00,2019-08-19,23:59:59,jernwern_SH_1000_01.tif,jernwern_2017_11_07_120305.jpg
+2019-08-20,00:00:00,2021-08-19,23:59:59,jernwern_SH_1000_02.tif,jernwern_2021_08_23_120305.jpg
+2021-08-20,00:00:00,9999-12-31,00:00:00,jernwern_SH_1000_03.tif,jernwern_2021_12_06_120305.jpg
+

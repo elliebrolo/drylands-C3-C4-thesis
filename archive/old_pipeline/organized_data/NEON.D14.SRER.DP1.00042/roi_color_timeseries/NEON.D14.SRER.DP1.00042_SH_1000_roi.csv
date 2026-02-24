@@ -1,0 +1,17 @@
+#
+# ROI List for NEON.D14.SRER.DP1.00042
+#
+# Site: NEON.D14.SRER.DP1.00042
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-10-28
+# Creation Time: 15:30:34
+# Update Date: 2019-10-28
+# Update Time: 15:30:34
+# Description: foregrounnd shrub
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2017-02-24,12:00:06,2018-06-06,12:00:05,NEON.D14.SRER.DP1.00042_SH_1000_01.tif,NEON.D14.SRER.DP1.00042_2018_05_13_120006.jpg
+2018-06-07,12:00:37,9999-12-31,00:00:00,NEON.D14.SRER.DP1.00042_SH_1000_02.tif,NEON.D14.SRER.DP1.00042_2018_06_07_120037.jpg
+

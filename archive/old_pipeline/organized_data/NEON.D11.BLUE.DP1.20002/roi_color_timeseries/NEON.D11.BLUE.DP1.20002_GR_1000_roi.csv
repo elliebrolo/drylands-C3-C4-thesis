@@ -1,0 +1,16 @@
+#
+# ROI List for NEON.D11.BLUE.DP1.20002
+#
+# Site: NEON.D11.BLUE.DP1.20002
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: oscarz
+# Creation Date: 2024-02-01
+# Creation Time: 17:38:28
+# Update Date: 2024-02-01
+# Update Time: 17:38:28
+# Description: Grassland on left hand side of image that is not being mowed
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-02-25,00:00:00,9999-12-31,00:00:00,NEON.D11.BLUE.DP1.20002_GR_1000_01.tif,NEON.D11.BLUE.DP1.20002_2021_03_01_120007.jpg
+

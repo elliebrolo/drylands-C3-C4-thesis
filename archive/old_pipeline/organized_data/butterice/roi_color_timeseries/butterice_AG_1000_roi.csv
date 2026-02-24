@@ -1,0 +1,19 @@
+#
+# ROI List for butterice
+#
+# Site: butterice
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: akpost
+# Creation Date: 2022-02-09
+# Creation Time: 17:06:12
+# Update Date: 2022-02-09
+# Update Time: 17:06:12
+# Description: rice field
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-01-24,13:17:08,2021-02-17,11:47:05,butterice_AG_1000_01.tif,butterice_2021_02_17_114705.jpg
+2021-02-18,11:47:06,2021-03-01,11:47:11,butterice_AG_1000_02.tif,butterice_2021_03_01_114711.jpg
+2021-03-02,11:47:05,2021-04-08,11:47:05,butterice_AG_1000_03.tif,butterice_2021_03_18_114705.jpg
+2021-04-09,11:47:05,9999-12-31,00:00:00,butterice_AG_1000_04.tif,butterice_2022_01_31_114705.jpg
+

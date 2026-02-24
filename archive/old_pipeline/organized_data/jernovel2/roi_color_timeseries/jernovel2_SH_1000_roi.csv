@@ -1,0 +1,15 @@
+#
+# ROI List for jernovel2
+#
+# Site: jernovel2
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2022-06-13
+# Creation Time: 17:59:13
+# Update Date: 2022-06-13
+# Update Time: 17:59:13
+# Description: Shrubs in foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-01-22,00:00:00,9999-12-31,00:00:00,jernovel2_SH_1000_01.tif,jernovel2_2022_01_23_120205.jpg

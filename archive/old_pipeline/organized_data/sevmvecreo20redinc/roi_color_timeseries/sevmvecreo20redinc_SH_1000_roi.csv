@@ -1,0 +1,16 @@
+#
+# ROI List for sevmvecreo20redinc
+#
+# Site: sevmvecreo20redinc
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: koi_begoi
+# Creation Date: 2023-07-07
+# Creation Time: 16:25:28
+# Update Date: 2023-07-07
+# Update Time: 16:25:28
+# Description: Creosote Bushes fill lower portion of FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-06-02,15:47:44,9999-12-31,00:00:00,sevmvecreo20redinc_SH_1000_01.tif,sevmvecreo20redinc_2023_06_25_124103.jpg
+

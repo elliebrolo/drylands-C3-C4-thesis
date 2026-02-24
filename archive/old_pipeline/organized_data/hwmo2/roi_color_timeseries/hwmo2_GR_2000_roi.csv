@@ -1,0 +1,15 @@
+#
+# ROI List for hwmo2
+#
+# Site: hwmo2
+# Veg Type: GR
+# ROI ID Number: 2000
+# Owner: tmilliman
+# Creation Date: 2020-01-06
+# Creation Time: 14:47:45
+# Update Date: 2020-01-06
+# Update Time: 14:47:45
+# Description: Pennisetum collard after camera replacement and refocus
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-12-14,00:00:00,9999-12-31,00:00:00,hwmo2_GR_2000_01.tif,hwmo2_2019_12_14_120805.jpg

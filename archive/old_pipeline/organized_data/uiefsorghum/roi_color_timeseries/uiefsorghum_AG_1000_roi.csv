@@ -1,0 +1,16 @@
+#
+# ROI List for uiefsorghum
+#
+# Site: uiefsorghum
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2019-10-28
+# Creation Time: 16:25:51
+# Update Date: 2019-10-28
+# Update Time: 16:25:51
+# Description: AG in foreground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-04-04,11:48:05,9999-12-31,00:00:00,uiefsorghum_AG_1000_01.tif,uiefsorghum_2019_04_17_141805.jpg
+

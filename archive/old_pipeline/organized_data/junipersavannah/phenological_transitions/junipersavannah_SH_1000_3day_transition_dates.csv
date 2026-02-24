@@ -1,0 +1,25 @@
+#
+# Transition date estimate for junipersavannah
+#
+# Site: junipersavannah
+# Veg Type: SH
+# ROI ID Number: 1000
+# Aggregation period: 3day
+# Year min: 2021
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:28:57
+# Spline RMSE gcc_mean: 0.00119
+# Spline RMSE gcc_50: 0.00125
+# Spline RMSE gcc_75: 0.00159
+# Spline RMSE gcc_90: 0.00181
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+junipersavannah,SH,1000,rising,gcc_90,2021-03-13,2021-03-29,2021-04-08,2021-03-09,2021-03-18,2021-04-05,2021-03-17,2021-04-02,2021-04-09,0.3664,0.37008,0.37703,0.36389,0.38911
+junipersavannah,SH,1000,rising,gcc_75,2021-03-16,2021-03-30,2021-04-09,2021-03-11,2021-03-27,2021-04-07,2021-03-25,2021-04-03,2021-04-11,0.36475,0.36819,0.37475,0.36237,0.38664
+junipersavannah,SH,1000,rising,gcc_50,2021-03-12,2021-03-30,2021-04-08,2021-03-08,2021-03-26,2021-04-06,2021-03-18,2021-04-02,2021-04-09,0.36175,0.36509,0.37148,0.35971,0.38241
+junipersavannah,SH,1000,rising,gcc_mean,2021-03-12,2021-03-28,2021-04-08,2021-03-09,2021-03-23,2021-04-06,2021-03-17,2021-03-31,2021-04-09,0.36221,0.36572,0.37198,0.36015,0.38257
+junipersavannah,SH,1000,falling,gcc_90,2023-10-07,2023-07-15,2023-07-05,2023-10-08,2023-07-19,2023-07-19,2023-10-02,2023-06-07,2023-06-07,0.35787,0.36406,0.37503,0.35408,0.39575
+junipersavannah,SH,1000,falling,gcc_75,2023-10-07,2023-07-12,2023-07-04,2023-10-08,2023-07-19,2023-07-19,2023-10-03,2023-06-07,2023-06-07,0.35686,0.36267,0.37365,0.35324,0.39344
+junipersavannah,SH,1000,falling,gcc_50,2021-07-25,2021-07-24,2021-07-22,2022-03-03,2022-03-03,2022-03-03,2021-07-10,2021-07-10,2021-07-10,0.35432,0.35986,0.37684,0.35165,0.38922
+junipersavannah,SH,1000,falling,gcc_mean,2021-07-25,2021-07-24,2021-07-22,2022-03-03,2022-03-03,2022-03-03,2021-07-10,2021-07-10,2021-07-10,0.35463,0.35987,0.37595,0.35177,0.3883

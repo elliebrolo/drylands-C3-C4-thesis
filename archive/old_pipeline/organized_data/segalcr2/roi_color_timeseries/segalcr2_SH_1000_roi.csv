@@ -1,0 +1,16 @@
+#
+# ROI List for segalcr2
+#
+# Site: segalcr2
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2020-03-03
+# Creation Time: 11:00:53
+# Update Date: 2021-02-15
+# Update Time: 16:43:21
+# Description: SH by the river
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-08-01,12:09:05,9999-12-31,00:00:00,segalcr2_SH_1000_01.tif,segalcr2_2019_08_12_121005.jpg
+

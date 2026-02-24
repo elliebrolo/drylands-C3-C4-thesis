@@ -1,0 +1,16 @@
+#
+# ROI List for yakimabasin1
+#
+# Site: yakimabasin1
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: akpost
+# Creation Date: 2022-07-19
+# Creation Time: 10:56:46
+# Update Date: 2022-07-19
+# Update Time: 10:56:46
+# Description: grass patches between shrubs
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-03-29,10:58:06,9999-12-31,00:00:00,yakimabasin1_GR_1000_01.tif,yakimabasin1_2022_06_09_105805.jpg
+

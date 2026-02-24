@@ -1,0 +1,19 @@
+#
+# ROI List for butte
+#
+# Site: butte
+# Veg Type: GR
+# ROI ID Number: 2000
+# Owner: tmilliman
+# Creation Date: 2021-08-10
+# Creation Time: 17:58:24
+# Update Date: 2023-07-14
+# Update Time: 12:29:26
+# Description: New GR ROI to accomodate baseline shift
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2020-04-26,00:00:00,2020-06-12,23:59:59,butte_GR_2000_01.tif,butte_2020_05_24_121232.jpg
+2020-06-23,00:00:00,2021-06-09,21:29:03,butte_GR_2000_02.tif,butte_2022_06_28_211509.jpg
+2021-06-11,05:30:29,2023-07-03,00:00:00,butte_GR_2000_02.tif,butte_2022_06_28_211509.jpg
+2023-07-07,00:00:00,9999-12-31,00:00:00,butte_GR_2000_02.tif,butte_2023_07_07_123033.jpg
+

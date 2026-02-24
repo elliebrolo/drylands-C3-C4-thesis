@@ -1,0 +1,19 @@
+#
+# Transition date estimate for sevmvecreo7ambinc
+#
+# Site: sevmvecreo7ambinc
+# Veg Type: SH
+# ROI ID Number: 1000
+# Aggregation period: 3day
+# Year min: 2023
+# Year max: 2023
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 17:09:39
+# Spline RMSE gcc_mean: 0.00186
+# Spline RMSE gcc_50: 0.00207
+# Spline RMSE gcc_75: 0.00266
+# Spline RMSE gcc_90: 0.00328
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+sevmvecreo7ambinc,SH,1000,falling,gcc_50,2023-10-21,2023-10-14,2023-10-04,2023-10-25,2023-10-18,2023-10-08,2023-10-16,2023-10-10,2023-10-02,0.34879,0.35146,0.35582,0.3475,0.36335
+sevmvecreo7ambinc,SH,1000,falling,gcc_mean,2023-10-21,2023-10-15,2023-10-05,2023-10-24,2023-10-19,2023-10-09,2023-10-17,2023-10-11,2023-10-03,0.34981,0.3523,0.35646,0.34849,0.36395

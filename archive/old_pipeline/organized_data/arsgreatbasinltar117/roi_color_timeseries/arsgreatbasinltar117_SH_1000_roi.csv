@@ -1,0 +1,16 @@
+#
+# ROI List for arsgreatbasinltar117
+#
+# Site: arsgreatbasinltar117
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: akpost
+# Creation Date: 2022-02-03
+# Creation Time: 17:04:22
+# Update Date: 2022-02-03
+# Update Time: 17:04:22
+# Description: shrubs in foreground, avoiding bare ground
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-03-10,12:16:17,2022-05-05,23:59:59,arsgreatbasinltar117_SH_1000_01.tif,arsgreatbasinltar117_2021_06_03_120115.jpg
+

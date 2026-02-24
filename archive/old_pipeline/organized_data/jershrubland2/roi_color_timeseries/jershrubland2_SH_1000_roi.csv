@@ -1,0 +1,16 @@
+#
+# ROI List for jershrubland2
+#
+# Site: jershrubland2
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2022-02-17
+# Creation Time: 16:33:13
+# Update Date: 2022-02-17
+# Update Time: 16:33:13
+# Description: Mesquite shrubs at jershrubland2
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2022-02-03,00:00:00,2023-08-15,23:59:59,jershrubland2_SH_1000_01.tif,jershrubland2_2022_01_22_145137.jpg
+

@@ -1,0 +1,50 @@
+n_sites_total,mean_record_length_years,median_record_length_years,min_record_length_years,max_record_length_years,q1_years,q3_years,pct_sites_active,earliest_start_date,latest_end_date_or_today_for_ongoing,n_active_with_missing_end_assumed_ongoing,today_used_for_ongoing
+99,6.113,6.5,0.665,16.153,3.528,7.951,96.97,2008-04-01,2025-02-03,0,2026-02-05
+# Notes: pct_sites_active is percentage of sites still active as of 2025-02-03.
+summary = pd.DataFrame([{
+   
+    # Mean (average) length of the observational record per site, in years.
+    # Useful for high-level summary but can be influenced by very long-running sites.
+    "mean_record_length_years": round(mean_years, 3),
+
+    # Median length of the observational record per site, in years.
+    # More robust than the mean and preferred for reporting skewed distributions.
+    "median_record_length_years": round(median_years, 3),
+
+    # Shortest continuous observational record among all sites (years).
+    # Helps identify very short-duration or recently established sites.
+    "min_record_length_years": round(min_years, 3),
+
+    # Longest continuous observational record among all sites (years).
+    # Indicates maximum temporal depth of the dataset.
+    "max_record_length_years": round(max_years, 3),
+
+    # First quartile (25th percentile) of record length (years).
+    # Indicates lower bound of the central half of the distribution.
+    "q1_years": round(q1, 3),
+
+    # Third quartile (75th percentile) of record length (years).
+    # Indicates upper bound of the central half of the distribution.
+    "q3_years": round(q3, 3),
+
+    # Percentage of sites that are currently active (active == True),
+    # regardless of record length.
+    "pct_sites_active": round(pct_active, 2),
+
+    # Earliest start date across all sites with valid temporal metadata.
+    # Defines the beginning of temporal coverage of the dataset.
+    "earliest_start_date": str(earliest_start),
+
+    # Latest end date across all sites.
+    # For ongoing sites (active=True with missing end date),
+    # today's date was used to represent current coverage.
+    "latest_end_date_or_today_for_ongoing": str(latest_end),
+
+    # Number of sites that were marked active=True but lacked a date_end,
+    # for which today's date was assumed as the effective end date.
+    "n_active_with_missing_end_assumed_ongoing": ongoing_count,
+
+    # Explicitly records the date used to represent "today" for ongoing sites,
+    # ensuring reproducibility if the script is rerun in the future.
+    "today_used_for_ongoing": str(today),
+}])

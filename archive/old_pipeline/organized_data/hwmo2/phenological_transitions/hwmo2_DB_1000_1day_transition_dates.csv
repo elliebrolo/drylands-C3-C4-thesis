@@ -1,0 +1,21 @@
+#
+# Transition date estimate for hwmo2
+#
+# Site: hwmo2
+# Veg Type: DB
+# ROI ID Number: 1000
+# Aggregation period: 1day
+# Year min: 2019
+# Year max: 2019
+# Final Processing Date: 2024-05-29
+# Final Processing Time: 16:23:27
+# Spline RMSE gcc_mean: 0.00182
+# Spline RMSE gcc_50: 0.00252
+# Spline RMSE gcc_75: 0.00239
+# Spline RMSE gcc_90: 0.00238
+#
+site,veg_type,roi_id,direction,gcc_value,transition_10,transition_25,transition_50,transition_10_lower_ci,transition_25_lower_ci,transition_50_lower_ci,transition_10_upper_ci,transition_25_upper_ci,transition_50_upper_ci,threshold_10,threshold_25,threshold_50,min_gcc,max_gcc
+hwmo2,DB,1000,falling,gcc_90,2019-10-29,2019-10-22,2019-10-07,2019-11-03,2019-10-24,2019-10-18,2019-10-23,2019-09-27,2019-09-27,0.37264,0.37519,0.37984,0.37089,0.38845
+hwmo2,DB,1000,falling,gcc_75,2019-10-23,2019-10-01,2019-09-26,2019-10-26,2019-10-18,2019-10-18,2019-10-20,2019-09-27,2019-09-12,0.37216,0.37453,0.37965,0.37096,0.38608
+hwmo2,DB,1000,falling,gcc_50,2019-10-14,2019-10-12,2019-09-27,2019-10-18,2019-10-18,2019-10-18,2019-09-27,2019-09-27,2019-09-25,0.36962,0.37102,0.37516,0.36863,0.38043
+hwmo2,DB,1000,falling,gcc_mean,2019-10-14,2019-10-11,2019-09-28,2019-10-18,2019-10-18,2019-10-18,2019-09-27,2019-09-27,2019-09-27,0.36846,0.3712,0.37454,0.36794,0.38102

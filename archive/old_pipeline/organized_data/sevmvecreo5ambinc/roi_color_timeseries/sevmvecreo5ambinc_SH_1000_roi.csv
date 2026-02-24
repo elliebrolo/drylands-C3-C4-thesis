@@ -1,0 +1,16 @@
+#
+# ROI List for sevmvecreo5ambinc
+#
+# Site: sevmvecreo5ambinc
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: koi_begoi
+# Creation Date: 2023-07-07
+# Creation Time: 15:02:10
+# Update Date: 2023-07-07
+# Update Time: 15:02:10
+# Description: Creosote Bush within Plot in right of FOV
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2023-06-02,14:02:33,9999-12-31,00:00:00,sevmvecreo5ambinc_SH_1000_01.tif,sevmvecreo5ambinc_2023_06_14_120232.jpg
+

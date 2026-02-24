@@ -1,0 +1,16 @@
+#
+# ROI List for jergrassland
+#
+# Site: jergrassland
+# Veg Type: GR
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2019-12-16
+# Creation Time: 15:23:17
+# Update Date: 2019-12-16
+# Update Time: 15:23:17
+# Description: GR is the primary veg type with SH as a secondary veg type.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-04-25,12:02:05,9999-12-31,00:00:00,jergrassland_GR_1000_01.tif,jergrassland_2019_02_18_124257.jpg
+

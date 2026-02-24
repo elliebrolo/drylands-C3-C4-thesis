@@ -1,0 +1,17 @@
+#
+# ROI List for twodafo
+#
+# Site: twodafo
+# Veg Type: DB
+# ROI ID Number: 1000
+# Owner: zakv
+# Creation Date: 2022-02-26
+# Creation Time: 19:07:46
+# Update Date: 2022-02-26
+# Update Time: 19:07:46
+# Description: Foreground trees
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2019-07-12,12:01:08,2020-08-22,11:56:06,twodafo_DB_1000_01.tif,twodafo_2020_08_22_115606.jpg
+2020-11-01,12:15:30,2021-05-10,11:56:05,twodafo_DB_1000_02.tif,twodafo_2021_05_10_115605.jpg
+

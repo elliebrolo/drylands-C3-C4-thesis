@@ -1,0 +1,5 @@
+Photosynthetic_Type,n_sites,n_rows,n_with_transitions,gcc_norm_amplitude_mean,gcc_norm_amplitude_std,gcc_norm_amplitude_median,MAT_mean,MAT_std,MAT_median,MAP_mean,MAP_std,MAP_median
+C3-dominant,59,59,59,1.0,0.0,1.0,12.53,4.77,12.65,512.19,239.45,443.0
+C4-dominant,78,78,57,1.0,0.0,1.0,13.13,3.27,13.2,469.73,322.59,267.0
+Mixed,22,22,22,1.0,0.0,1.0,12.07,4.59,11.0,446.86,275.34,338.0
+Unknown,84,84,84,1.0,0.0,1.0,11.72,4.54,11.75,554.8,305.13,430.0

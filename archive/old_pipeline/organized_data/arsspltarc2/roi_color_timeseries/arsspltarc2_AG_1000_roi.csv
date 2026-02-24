@@ -1,0 +1,16 @@
+#
+# ROI List for arsspltarc2
+#
+# Site: arsspltarc2
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2019-06-24
+# Creation Time: 13:47:21
+# Update Date: 2019-06-24
+# Update Time: 13:47:21
+# Description: Managed field
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-02-09,00:00:00,9999-12-31,00:00:00,arsspltarc2_AG_1000_01.tif,arsspltarc2_2018_02_09_121800.jpg
+  

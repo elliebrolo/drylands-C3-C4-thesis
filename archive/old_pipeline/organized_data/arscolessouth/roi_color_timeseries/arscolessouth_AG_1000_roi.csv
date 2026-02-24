@@ -1,0 +1,17 @@
+#
+# ROI List for arscolessouth
+#
+# Site: arscolessouth
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2019-11-26
+# Creation Time: 10:27:48
+# Update Date: 2023-07-17
+# Update Time: 14:22:15
+# Description: AG land cover type.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2018-08-17,13:44:33,2022-07-28,20:00:49,arscolessouth_AG_1000_01.tif,arscolessouth_2018_08_17_134433.jpg
+2022-09-06,13:30:42,9999-12-31,00:00:00,arscolessouth_AG_1000_01.tif,arscolessouth_2022_09_06_143051.jpg
+

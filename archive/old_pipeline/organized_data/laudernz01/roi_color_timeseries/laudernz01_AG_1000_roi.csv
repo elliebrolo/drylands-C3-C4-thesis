@@ -1,0 +1,16 @@
+#
+# ROI List for laudernz01
+#
+# Site: laudernz01
+# Veg Type: AG
+# ROI ID Number: 1000
+# Owner: tmilliman
+# Creation Date: 2021-04-21
+# Creation Time: 13:21:14
+# Update Date: 2021-04-21
+# Update Time: 13:21:14
+# Description: Pasture on other side of fence.
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2021-04-09,00:00:00,9999-12-31,00:00:00,laudernz01_AG_1000_01.tif,laudernz01_2021_04_09_105526.jpg
+  

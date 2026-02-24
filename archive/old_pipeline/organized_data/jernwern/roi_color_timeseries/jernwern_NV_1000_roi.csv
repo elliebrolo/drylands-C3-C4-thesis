@@ -1,0 +1,16 @@
+#
+# ROI List for jernwern
+#
+# Site: jernwern
+# Veg Type: NV
+# ROI ID Number: 1000
+# Owner: bijan
+# Creation Date: 2018-01-30
+# Creation Time: 10:22:27
+# Update Date: 2018-01-30
+# Update Time: 10:22:27
+# Description: non vegetated interspaces between shrubs
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2017-11-07,12:03:05,9999-12-31,00:00:00,jernwern_NV_1000_01.tif,jernwern_2017_11_07_120305.jpg
+

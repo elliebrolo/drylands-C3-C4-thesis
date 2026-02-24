@@ -1,0 +1,17 @@
+#
+# ROI List for kendall
+#
+# Site: kendall
+# Veg Type: SH
+# ROI ID Number: 1000
+# Owner: amyoung
+# Creation Date: 2019-11-08
+# Creation Time: 14:59:32
+# Update Date: 2019-11-08
+# Update Time: 14:59:32
+# Description: Shrub vegetation at Kendall Grassland Site
+#
+start_date,start_time,end_date,end_time,maskfile,sample_image
+2012-08-08,12:01:12,2013-05-02,12:01:08,kendall_SH_1000_01.tif,kendall_2013_05_02_120108.jpg
+2013-05-03,12:01:11,9999-12-31,23:59:59,kendall_SH_1000_02.tif,kendall_2019_11_06_120807.jpg
+# 2013-05-03,12:01:11,2019-11-06,12:08:07,kendall_SH_1000_02.tif,kendall_2019_11_06_120807.jpg
