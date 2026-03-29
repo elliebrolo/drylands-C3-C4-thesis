@@ -1,3 +1,14 @@
+"""Reads:
+- outputs/sites/site_climate_model_table.csv  (contains sitename + 12 monthly t2m climatology cols)
+- /data/processed/metadata.csv
+  (contains sitename, photo_pathway)
+
+Writes:
+- outputs/figures/site_monthly_temp/ALL_SITES_overlay.png
+- Wrote 99 per-site plots to: outputs/figures/site_monthly_temp
+"""
+
+
 from __future__ import annotations
 
 from pathlib import Path
@@ -13,8 +24,8 @@ except Exception:
     HAS_SCIPY = False
 
 
-IN_CSV = Path("outputs/sites/site_climate_model_table.csv")
-METADATA_CSV = Path("data/processed/metadata.csv")
+IN_CSV = Path("outputs/sites/100dom_site_climate_model_table.csv")
+METADATA_CSV = Path("data/processed/100dom_metadata.csv")
 
 OUT_DIR = Path("outputs/figures/site_monthly_temp")
 OUT_DIR.mkdir(parents=True, exist_ok=True)

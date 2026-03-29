@@ -1,6 +1,6 @@
 # src/visualization/timeseries_curve.py
 """
-Figure 2: Mean monthly temperature climatology curves by photosynthetic dominance.
+Figure 2: Mean monthly temperature climatology curves by Photosynthetic Pathway Class.
 
 - Uses 30-year monthly climatology columns t2m_clim_m01_c ... t2m_clim_m12_c
 - Computes group-wise mean across sites for each month (C3, C4, Mixed)
@@ -23,7 +23,7 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
-IN_CSV = Path("outputs/sites/site_climate_model_table.csv")
+IN_CSV = Path("outputs/sites/100dom_site_climate_model_table.csv")
 OUT_PNG = Path("outputs/figures/monthly_mean_timeseries_by_pathway.png")
 OUT_PNG.parent.mkdir(parents=True, exist_ok=True)
 
@@ -119,7 +119,7 @@ def plot_mean_curves(
                 linewidth=0,
             )
 
-    ax.set_title("Thirty-Year (1996-2025) Monthly Temperature Climatology by Photosynthetic Dominance")
+    ax.set_title("Monthly Mean Temperature Climatology Averaged by Photosynthetic Pathway Class (1996–2025)")
     ax.set_xlabel("Month")
     ax.set_ylabel("Mean monthly temperature (°C)")
 

@@ -1,3 +1,9 @@
+"""
+Outputs:
+- outputs/figures/monthly_temp_boxplots_by_pathway.png: boxplots of monthly temperature climatology by photosynthetic pathway group (C3/C4/Mixed)
+"""
+
+
 from __future__ import annotations
 
 from pathlib import Path
@@ -6,7 +12,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-IN_CSV = Path("outputs/sites/site_climate_model_table.csv")
+IN_CSV = Path("outputs/sites/100dom_site_climate_model_table.csv")
 OUT_PNG = Path("outputs/figures/monthly_temp_boxplots_by_pathway.png")
 OUT_PNG.parent.mkdir(parents=True, exist_ok=True)
 
@@ -93,7 +99,7 @@ def grouped_monthly_boxplot(long: pd.DataFrame, out_png: Path) -> None:
             patch.set_edgecolor("black")
 
     ax.set_title(
-        "Thirty-Year Monthly Temperature Climatology Across Photosynthetic Dominance Types in Global Drylands",
+        "Boxplots of Monthly Temperature Climatology by Photosynthetic Pathway Class (1996-2025)",
         fontsize=13,
     )
 

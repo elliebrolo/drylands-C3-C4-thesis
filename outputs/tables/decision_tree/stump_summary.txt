@@ -1,0 +1,32 @@
+Decision-stump (depth=1) threshold selection
+==========================================
+
+Input CSV: outputs/sites/100dom_site_climate_model_table.csv
+Rows used (C3/C4 only, complete cases): 67
+Class counts:
+photo_pathway
+C3    59
+C4     8
+
+Full-data best split
+-------------------
+Criterion: entropy
+Selected variable: t2m_clim_m06_c
+Split threshold (°C): 23.4733
+
+Cross-validated performance
+---------------------------
+Metric: balanced_accuracy
+Folds: 5
+Mean ± SD: 0.5000 ± 0.0000
+Per-fold scores: [0.5 0.5 0.5 0.5 0.5]
+
+Bootstrap stability
+-------------------
+Bootstraps: 300
+Most frequent variable: t2m_clim_m06_c (62.7% of bootstraps)
+Threshold distribution for most frequent variable:
+Median (°C): 23.4733
+95% interval (2.5–97.5%): [18.8240, 25.3112]
+
+Wrote bootstrap table: outputs/tables/decision_tree_stump/bootstrap_thresholds.csv

@@ -46,8 +46,8 @@ def detect_30yr_window(ds: xr.Dataset, time_name: str = "valid_time") -> tuple[s
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--era5_nc", type=Path, required=True, help="ERA5 NetCDF with monthly t2m")
-    ap.add_argument("--metadata_csv", type=Path, default=Path("data/processed/metadata.csv"))
+    ap.add_argument("--era5_nc", type=Path, required=True, default=Path("data/raw/era5/34b61d2905bed1d341ecea954f45ad2d.nc"), help="ERA5 NetCDF with monthly t2m")
+    ap.add_argument("--metadata_csv", type=Path, default=Path("data/processed/100dom_metadata.csv"))
     ap.add_argument("--out_climate_dir", type=Path, default=Path("outputs/sites"))
     ap.add_argument("--time_name", type=str, default="valid_time")
     ap.add_argument("--lat_name", type=str, default="latitude")
@@ -199,7 +199,7 @@ def main() -> None:
 
     model_df_out = model_df[[c for c in keep_cols if c in model_df.columns]].copy()
 
-    model_path = out_dir / "site_climate_model_table.csv"
+    model_path = out_dir / "100dom_site_climate_model_table.csv"
     model_df_out.to_csv(model_path, index=False)
 
     # Optional: print a quick diagnostic

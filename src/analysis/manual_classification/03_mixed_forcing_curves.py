@@ -1,3 +1,10 @@
+"""
+Outputs: 
+- outputs/tables/threshold_sweep_windows/sweep_metrics_endpoints.csv: balanced accuracy and confusion matrix components (TPR/TNR) for each threshold and 10-year window, computed on endpoint sites only (C3 vs C4)
+- outputs/tables/threshold_sweep_windows/mixed_forcing.csv: percentage of Mixed sites predicted as C4 at each threshold and window
+"""
+
+
 from __future__ import annotations
 
 from pathlib import Path
@@ -7,7 +14,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-IN_CSV_DEFAULT = Path("outputs/sites/site_climate_model_table.csv")
+IN_CSV_DEFAULT = Path("outputs/sites/100dom_site_climate_model_table.csv")
 OUT_TABLE_DIR_DEFAULT = Path("outputs/tables/threshold_sweep")
 OUT_FIG_DIR_DEFAULT = Path("outputs/figures/threshold_sweep")
 
@@ -68,7 +75,7 @@ def main() -> None:
     ax.plot(out["threshold_c"], out["pct_mixed_pred_c4"], marker="o", linewidth=1.5, label="% Mixed → C4")
     ax.plot(out["threshold_c"], out["pct_mixed_pred_c3"], marker="o", linewidth=1.5, label="% Mixed → C3")
 
-    ax.set_title(f"Mixed forcing under mutually exclusive thresholding (n={n_mixed} Mixed sites)")
+    ax.set_title(f"Proportion of Mixed Sites Assigned to C3 or C4 Across Candidate Temperature Thresholds")
     ax.set_xlabel("Threshold T (°C) on hottest-month temperature")
     ax.set_ylabel("Percentage of Mixed sites assigned (%)")
     ax.set_ylim(-2, 102)

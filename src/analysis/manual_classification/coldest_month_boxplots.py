@@ -1,4 +1,4 @@
-# src/analysis/hottest_month_by_pathway_boxplot.py
+# src/analysis/coldest_month_by_pathway_boxplot.py
 
 from __future__ import annotations
 
@@ -8,8 +8,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 
-IN_CSV = Path("outputs/sites/site_climate_model_table.csv")
-OUT_PNG = Path("outputs/figures/hottest_month_distribution.png")
+IN_CSV = Path("outputs/sites/100dom_site_climate_model_table.csv")
+OUT_PNG = Path("outputs/figures/coldest_month_boxplots.png")
 OUT_PNG.parent.mkdir(parents=True, exist_ok=True)
 
 GROUPS = ["C3", "C4", "Mixed"]
@@ -26,18 +26,18 @@ def main():
     df = pd.read_csv(IN_CSV)
 
     df["photo_pathway"] = df["photo_pathway"].astype(str).str.strip()
-    df["t2m_hottest_month_c"] = pd.to_numeric(
-        df["t2m_hottest_month_c"], errors="coerce"
+    df["t2m_coldest_month_c"] = pd.to_numeric(
+        df["t2m_coldest_month_c"], errors="coerce"
     )
 
-    df = df.dropna(subset=["t2m_hottest_month_c"])
+    df = df.dropna(subset=["t2m_coldest_month_c"])
     df = df[df["photo_pathway"].isin(GROUPS)]
 
     fig, ax = plt.subplots(figsize=(7, 5))
 
     data = []
     for g in GROUPS:
-        vals = df.loc[df["photo_pathway"] == g, "t2m_hottest_month_c"].values
+        vals = df.loc[df["photo_pathway"] == g, "t2m_coldest_month_c"].values
         data.append(vals)
 
     bp = ax.boxplot(
@@ -71,12 +71,11 @@ def main():
     means = [vals.mean() for vals in data]
 
     y_min, y_max = ax.get_ylim()
-    y_offset = 0.01 * (y_max - y_min)   # tiny vertical nudge (optional)
-    x_offset = 0.18                      # move label to the right of the box
+    y_offset = 0.01 * (y_max - y_min)
+    x_offset = 0.18
 
     for i, mean_val in enumerate(means, start=1):
 
-        # mean marker (keep at the category center)
         ax.scatter(
             i, mean_val,
             marker="o",
@@ -85,7 +84,6 @@ def main():
             zorder=4
         )
 
-        # label to the right of the box, aligned with the mean marker
         ax.text(
             i + x_offset,
             mean_val + y_offset,
@@ -104,9 +102,9 @@ def main():
     ax.set_xticks([1, 2, 3])
     ax.set_xticklabels([f"{g} (n={n})" for g, n in zip(GROUPS, n_sites)])
 
-    ax.set_ylabel("Maximum Mean Monthly Temperature (°C)")
+    ax.set_ylabel("Minimum Mean Monthly Temperature (°C)")
     ax.set_title(
-        "Maximum Mean Monthly Temperature by Photosynthetic Dominance"
+        "Coldest-Month Temperature by Photosynthetic Pathway Class"
     )
 
     ax.grid(axis="y", linestyle="--", alpha=0.3)

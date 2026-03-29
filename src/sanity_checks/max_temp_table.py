@@ -1,6 +1,6 @@
 """
 Create a per-site table of maximum mean monthly temperature (°C),
-categorized by photosynthetic dominance (C3 / C4 / Mixed).
+categorized by Photosynthetic Pathway Class (C3 / C4 / Mixed).
 
 Input:
   outputs/sites/site_climate_model_table.csv

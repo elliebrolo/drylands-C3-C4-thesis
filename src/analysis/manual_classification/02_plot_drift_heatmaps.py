@@ -1,3 +1,10 @@
+"""
+Outputs:
+- outputs/figures/threshold_sweep/fig_balacc_heatmap_threshold_vs_window.png: heatmap of balanced accuracy across thresholds and 10-year windows
+- outputs/figures/threshold_sweep/fig_balacc_timeseries_at_key_thresholds.png: line plot of balanced accuracy drift across windows at selected thresholds
+"""
+
+
 from __future__ import annotations
 
 from pathlib import Path

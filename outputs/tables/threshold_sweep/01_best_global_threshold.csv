@@ -1,0 +1,2 @@
+group_col,group_value,threshold_c,n_sites,n_c3,n_c4,tpr_c4,tnr_c3,balanced_accuracy,accuracy,tie_count,tied_threshold_min_c,tied_threshold_max_c
+__GLOBAL__,__GLOBAL__,25.5,67,59,8,0.75,0.711864406779661,0.7309322033898304,0.7164179104477612,1,25.5,25.5

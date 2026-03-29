@@ -20,7 +20,7 @@ import folium
 # Paths
 # ----------------------------
 PROJECT_ROOT = Path(__file__).resolve().parents[2]  # assumes src/visualization/this_file.py
-IN_CSV = PROJECT_ROOT / "outputs" / "sites" / "photosynthesis_labels.csv"
+IN_CSV = PROJECT_ROOT / "outputs" / "sites" / "100dom_photosynthesis_labels.csv"
 
 OUT_DIR = PROJECT_ROOT / "outputs" / "figures"
 OUT_HTML = OUT_DIR / "site_locations_map.html"
@@ -316,7 +316,7 @@ def make_static_map(
 
 
 def main() -> None:
-    df = load_sites(IN_CSV)
+    df = load_sites(IN_CSV) 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
 
     # filter to USA (or NA) first

@@ -1,0 +1,4 @@
+group_col,group_value,threshold_c,n_sites,n_c3,n_c4,tpr_c4,tnr_c3,balanced_accuracy,accuracy,tie_count,tied_threshold_min_c,tied_threshold_max_c
+koeppen_geiger,BSk,26.0,20,15,5,0.8,0.7333333333333333,0.7666666666666666,0.75,1,26.0,26.0
+koeppen_geiger,Cfa,26.5,5,4,1,1.0,0.5,0.75,0.6,1,26.5,26.5
+koeppen_geiger,Dfb,21.0,7,6,1,1.0,0.6666666666666666,0.8333333333333333,0.7142857142857143,1,21.0,21.0

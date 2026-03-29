@@ -13,14 +13,15 @@ import pandas as pd
 # ----------------------------
 PROJECT_ROOT = Path(__file__).resolve().parents[2]  # adjust if needed
 
-SITES_CSV = PROJECT_ROOT / "data" / "processed" / "metadata_copy.csv"
+SITES_CSV = PROJECT_ROOT / "data" / "processed" / "metadata.csv"
 LOOKUP_AUDIT = PROJECT_ROOT / "outputs" / "species" / "lookup_audit.csv"
 
-OUT_SITES = PROJECT_ROOT / "outputs" / "sites" / "DELETE.csv"
-OUT_SITE_LABEL_COUNTS = PROJECT_ROOT / "outputs" / "stats" / "DELETEsite_label_counts.csv"
+OUT_SITES = PROJECT_ROOT / "outputs" / "sites" / "100dom_photosynthesis_labels.csv"
+OUT_SITE_LABEL_COUNTS = PROJECT_ROOT / "outputs" / "stats" / "100dom_site_label_counts.csv"
 
 
-DOMINANCE_THRESHOLD = 0.67  # 0.67 & 0.75 have the same results => dominant, else Mixed
+DOMINANCE_THRESHOLD = 1
+  # 0.67 & 0.75 have the same results => dominant, else Mixed
 
 # Optional: Manual fallbacks applied at token-level
 FALLBACK_MAP = {

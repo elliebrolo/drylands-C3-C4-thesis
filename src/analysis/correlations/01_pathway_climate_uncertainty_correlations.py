@@ -13,7 +13,7 @@ except Exception:
     HAS_SCIPY = False
 
 
-DEFAULT_IN = Path("outputs/sites/site_climate_model_table.csv")
+DEFAULT_IN = Path("outputs/sites/100dom_site_climate_model_table.csv")
 DEFAULT_OUTDIR = Path("outputs/tables/correlations")
 
 

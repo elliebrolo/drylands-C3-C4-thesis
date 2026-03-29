@@ -13,13 +13,13 @@ import pandas as pd
 # ----------------------------
 PROJECT_ROOT = Path(__file__).resolve().parents[2]  # assumes src/preprocessing/this_file.py
 
-IN_CSV = PROJECT_ROOT / "outputs" / "sites" / "photosynthesis_labels.csv"
+IN_CSV = PROJECT_ROOT / "outputs" / "sites" / "100dom_photosynthesis_labels.csv"
 
 # Where the "real" metadata lives (your note)
 RAW_META_DIR = PROJECT_ROOT / "data" / "raw" / "phenocamSites"
 
 # Output: write a new enriched file (safer), and optionally overwrite original
-OUT_ENRICHED = PROJECT_ROOT / "data" / "processed" / "metadata.csv"
+OUT_ENRICHED = PROJECT_ROOT / "data" / "processed" / "100dom_metadata.csv"
 OVERWRITE_ORIGINAL = False  # set True if you want to overwrite IN_CSV
 
 

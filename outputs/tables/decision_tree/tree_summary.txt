@@ -1,0 +1,46 @@
+Multiclass decision-tree threshold sensitivity
+============================================
+
+Input CSV: outputs/sites/100dom_site_climate_model_table.csv
+Rows used (C3/C4/Mixed, complete cases): 99
+Class counts:
+photo_pathway
+C3       59
+Mixed    32
+C4        8
+
+Full-data best root split
+------------------------
+Criterion: entropy
+Max depth: 1
+Selected variable: t2m_clim_m06_c (Jun)
+Root threshold (°C): 18.8591
+
+Root split behavior (full-data fit)
+----------------------------------
+Left node prediction:  C3  counts={'C3': 1, 'C4': 0, 'Mixed': 0}
+Right node prediction: C3 counts={'C3': 0, 'C4': 0, 'Mixed': 0}
+
+Cross-validated performance
+---------------------------
+Metric: balanced_accuracy (multiclass macro-recall)
+Folds requested: 5 (used: 5)
+Mean ± SD: 0.3444 ± 0.0248
+Per-fold scores: [0.3333 0.3889 0.3333 0.3333 0.3333]
+
+Full-data confusion matrix (diagnostic)
+--------------------------------------
+Rows=true, Cols=pred, labels=[C3,C4,Mixed]
+[[59  0  0]
+ [ 8  0  0]
+ [32  0  0]]
+
+Bootstrap stability
+-------------------
+Bootstraps: 300
+Most frequent root variable: t2m_clim_m06_c (Jun) (61.7% of bootstraps)
+Threshold distribution for most frequent variable:
+Median (°C): 19.0994
+95% interval (2.5–97.5%): [18.7274, 25.2279]
+
+Wrote bootstrap table: outputs/tables/decision_tree_multiclass/bootstrap_splits.csv

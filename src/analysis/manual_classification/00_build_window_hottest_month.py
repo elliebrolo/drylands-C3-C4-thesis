@@ -1,3 +1,11 @@
+"""
+Outputs:
+- outputs/tables/threshold_sweep_windows/site_window_hottest_month.csv: hottest month temperature and index for each site and 10-year window
+- outputs/tables/threshold_sweep_windows/window_qc.csv: QC info on number of months available in each window (should be ~120 for 10 years of monthly data)
+(ERA5 time coverage: 1940–2025 (requested 1996–2025))
+"""
+
+
 from __future__ import annotations
 
 from pathlib import Path
@@ -17,7 +25,7 @@ def lon_to_360(lon: float) -> float:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--era5_nc", type=Path, required=True)
-    ap.add_argument("--metadata_csv", type=Path, default=Path("data/processed/metadata.csv"))
+    ap.add_argument("--metadata_csv", type=Path, default=Path("data/processed/100dom_metadata.csv"))
     ap.add_argument("--time_name", type=str, default="valid_time")
     ap.add_argument("--lat_name", type=str, default="latitude")
     ap.add_argument("--lon_name", type=str, default="longitude")

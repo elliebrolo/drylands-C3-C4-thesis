@@ -1,3 +1,11 @@
+"""
+Outputs:
+- outputs/tables/threshold_sweep/02_flip_counts_by_site.csv: flip count and transition thresholds per site
+- outputs/tables/threshold_sweep/02_flip_summary_by_pathway.csv: summary of flip counts by pathway group
+- outputs/figures/threshold_sweep/fig02_flip_rate_distribution_by_pathway.png: boxplot of flip count distribution by pathway group
+"""
+
+
 from __future__ import annotations
 
 from pathlib import Path
@@ -7,7 +15,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-IN_CSV_DEFAULT = Path("outputs/sites/site_climate_model_table.csv")
+IN_CSV_DEFAULT = Path("outputs/sites/100dom_site_climate_model_table.csv")
 OUT_TABLE_DIR_DEFAULT = Path("outputs/tables/threshold_sweep")
 OUT_FIG_DIR_DEFAULT = Path("outputs/figures/threshold_sweep")
 
@@ -126,8 +134,8 @@ def main() -> None:
     for patch in bp["boxes"]:
         patch.set_alpha(0.6)
 
-    ax.set_title("Threshold-sweep instability (flip count) by photosynthetic dominance")
-    ax.set_xlabel("Photosynthetic dominance (ground truth)")
+    ax.set_title("Threshold-sweep instability (flip count) by Photosynthetic Pathway Class")
+    ax.set_xlabel("Photosynthetic Pathway Class (ground truth)")
     ax.set_ylabel("Number of label flips across thresholds")
     ax.grid(True, axis="y", linewidth=0.4, alpha=0.4)
 

@@ -1,3 +1,11 @@
+"""
+CLI: python src/analysis/manual_classification/04_confusion_snapshots.py --make_fig --thresholds 22 23.5 24 24.5 25
+Outputs:
+- outputs/tables/threshold_sweep/04_confusion_tables.csv: confusion matrix components (percent within true class) for each threshold, computed on all sites (C3, C4, Mixed)
+- outputs/figures/threshold_sweep/fig04_confusion_heatmaps.png: heatmap of confusion matrix percentages for each threshold (3 true classes x 2 pred classes)
+"""
+
+
 from __future__ import annotations
 
 from pathlib import Path
@@ -7,7 +15,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 
-IN_CSV_DEFAULT = Path("outputs/sites/site_climate_model_table.csv")
+IN_CSV_DEFAULT = Path("outputs/sites/100dom_site_climate_model_table.csv")
 OUT_TABLE_DIR_DEFAULT = Path("outputs/tables/threshold_sweep")
 OUT_FIG_DIR_DEFAULT = Path("outputs/figures/threshold_sweep")
 
@@ -142,7 +150,7 @@ def main() -> None:
     cbar = fig.colorbar(im, ax=axes.ravel().tolist(), fraction=0.03, pad=0.02)
     cbar.set_label("% within true", fontsize=9)
 
-    fig.suptitle("Confusion snapshots (percent within true class)", fontsize=12, y=1.02)
+    fig.suptitle("Confusion Snapshots Around the Optimal Threshold (% within each true class)", fontsize=12, y=1.02)
 
     out_fig = args.out_fig_dir / "fig04_confusion_heatmaps.png"
     fig.savefig(out_fig, dpi=300, bbox_inches="tight")

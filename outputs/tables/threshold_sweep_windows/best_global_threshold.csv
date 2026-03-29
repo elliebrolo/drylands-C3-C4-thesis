@@ -1,0 +1,2 @@
+threshold_c,mean_balanced_accuracy,sd_balanced_accuracy,min_balanced_accuracy,max_balanced_accuracy,n_windows
+25.5,0.7333535108958837,0.012027587609704361,0.7055084745762712,0.7563559322033898,21.0

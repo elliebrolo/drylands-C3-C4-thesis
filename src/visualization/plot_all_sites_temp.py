@@ -26,8 +26,8 @@ except Exception:
     HAS_SCIPY = False
 
 
-IN_CSV = Path("outputs/sites/site_climate_model_table.csv")
-METADATA_CSV = Path("data/processed/metadata.csv")
+IN_CSV = Path("outputs/sites/100dom_site_climate_model_table.csv")
+METADATA_CSV = Path("data/processed/100dom_metadata.csv")
 
 OUT_DIR = Path("outputs/figures/site_monthly_temp")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -38,8 +38,8 @@ MONTHS = np.arange(1, 13)
 # Fixed colors by dominance/pathway label
 PATHWAY_COLORS = {
     "C3": "#BDBDBD",   # light grey (background)
-    "C4": "#E66100",   # strong orange
-    "Mixed": "#5E3C99",         # deep purple
+    "C4": "#FF6701",   # strong orange E66100
+    "Mixed": "#A589AC",         # deep purple 5E3C99
 }
 
 
